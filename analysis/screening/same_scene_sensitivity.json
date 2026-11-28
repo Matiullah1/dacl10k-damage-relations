@@ -1,0 +1,526 @@
+{
+  "validation_images_excluded": [
+    "dacl10k_v2_validation_0331",
+    "dacl10k_v2_validation_0498",
+    "dacl10k_v2_validation_0507",
+    "dacl10k_v2_validation_0533",
+    "dacl10k_v2_validation_0606",
+    "dacl10k_v2_validation_0611",
+    "dacl10k_v2_validation_0651"
+  ],
+  "training_images_excluded_from_screening": [
+    "dacl10k_v2_train_2622",
+    "dacl10k_v2_train_2806",
+    "dacl10k_v2_train_2884",
+    "dacl10k_v2_train_2900",
+    "dacl10k_v2_train_2924",
+    "dacl10k_v2_train_2928",
+    "dacl10k_v2_train_2932",
+    "dacl10k_v2_train_2938",
+    "dacl10k_v2_train_2941",
+    "dacl10k_v2_train_2943",
+    "dacl10k_v2_train_3030",
+    "dacl10k_v2_train_3033",
+    "dacl10k_v2_train_3130",
+    "dacl10k_v2_train_3154",
+    "dacl10k_v2_train_3166",
+    "dacl10k_v2_train_3177",
+    "dacl10k_v2_train_3227",
+    "dacl10k_v2_train_3235",
+    "dacl10k_v2_train_3259",
+    "dacl10k_v2_train_3268",
+    "dacl10k_v2_train_3343",
+    "dacl10k_v2_train_3356",
+    "dacl10k_v2_train_4124",
+    "dacl10k_v2_train_4126",
+    "dacl10k_v2_train_4232",
+    "dacl10k_v2_train_4267",
+    "dacl10k_v2_train_4271",
+    "dacl10k_v2_train_4306",
+    "dacl10k_v2_train_4320",
+    "dacl10k_v2_train_4329",
+    "dacl10k_v2_train_4429",
+    "dacl10k_v2_train_4430"
+  ],
+  "predictions": {
+    "regions_removed": 13,
+    "annotated_regions_removed": 5,
+    "stats": {
+      "FP share, rule-violating predictions": {
+        "all": 65.48672566371681,
+        "excluded": 65.48672566371681,
+        "change": 0.0
+      },
+      "FP share, rule-following predictions": {
+        "all": 33.43283582089553,
+        "excluded": 33.46774193548387,
+        "change": 0.03490611458834536
+      },
+      "FP share difference (points)": {
+        "all": 32.053889842821285,
+        "excluded": 32.01898372823294,
+        "change": -0.03490611458834536
+      },
+      "model host violations (%), fpn_mit_b3_512": {
+        "all": 7.446808510638298,
+        "excluded": 7.581227436823104,
+        "change": 0.13441892618480633
+      },
+      "model host violations (%), fpn_mit_b3_512_frac10": {
+        "all": 14.285714285714285,
+        "excluded": 14.423076923076922,
+        "change": 0.13736263736263687
+      },
+      "model host violations (%), fpn_mit_b3_512_frac10_baseline_seed43": {
+        "all": 13.227513227513226,
+        "excluded": 13.297872340425531,
+        "change": 0.07035911291230512
+      },
+      "model host violations (%), fpn_mit_b3_512_frac10_baseline_seed44": {
+        "all": 11.961722488038278,
+        "excluded": 12.01923076923077,
+        "change": 0.05750828119249185
+      },
+      "model host violations (%), fpn_resnext50_32x4d_512": {
+        "all": 5.263157894736842,
+        "excluded": 5.357142857142857,
+        "change": 0.09398496240601517
+      },
+      "found, rule-following labels (%), fpn_mit_b3_512": {
+        "all": 82.4742268041237,
+        "excluded": 82.19895287958116,
+        "change": -0.27527392454254596
+      },
+      "found, rule-violating labels (%), fpn_mit_b3_512": {
+        "all": 41.30434782608695,
+        "excluded": 43.18181818181818,
+        "change": 1.8774703557312264
+      },
+      "found, rule-following labels (%), fpn_resnext50_32x4d_512": {
+        "all": 71.64948453608247,
+        "excluded": 71.72774869109948,
+        "change": 0.07826415501700978
+      },
+      "found, rule-violating labels (%), fpn_resnext50_32x4d_512": {
+        "all": 28.26086956521739,
+        "excluded": 29.545454545454547,
+        "change": 1.284584980237156
+      },
+      "found, rule-following labels (%), fpn_mit_b3_512_frac10": {
+        "all": 58.24742268041238,
+        "excluded": 58.1151832460733,
+        "change": -0.13223943433907692
+      },
+      "found, rule-violating labels (%), fpn_mit_b3_512_frac10": {
+        "all": 28.26086956521739,
+        "excluded": 29.545454545454547,
+        "change": 1.284584980237156
+      },
+      "found, rule-following labels (%), fpn_mit_b3_512_frac10_baseline_seed43": {
+        "all": 53.608247422680414,
+        "excluded": 53.92670157068062,
+        "change": 0.31845414800020677
+      },
+      "found, rule-violating labels (%), fpn_mit_b3_512_frac10_baseline_seed43": {
+        "all": 23.91304347826087,
+        "excluded": 25.0,
+        "change": 1.086956521739129
+      },
+      "found, rule-following labels (%), fpn_mit_b3_512_frac10_baseline_seed44": {
+        "all": 61.34020618556701,
+        "excluded": 61.78010471204188,
+        "change": 0.43989852647487027
+      },
+      "found, rule-violating labels (%), fpn_mit_b3_512_frac10_baseline_seed44": {
+        "all": 26.08695652173913,
+        "excluded": 27.27272727272727,
+        "change": 1.1857707509881408
+      },
+      "annotation host violations (%)": {
+        "all": 19.166666666666668,
+        "excluded": 18.72340425531915,
+        "change": -0.44326241134751854
+      },
+      "Table 9: Low confidence @ 10%": {
+        "all": 16.097560975609756,
+        "excluded": 16.00985221674877,
+        "change": -0.0877087588609875
+      },
+      "Table 9: Low confidence @ 20%": {
+        "all": 30.975609756097562,
+        "excluded": 31.03448275862069,
+        "change": 0.05887300252312855
+      },
+      "Table 9: Low confidence @ 30%": {
+        "all": 48.292682926829265,
+        "excluded": 48.029556650246306,
+        "change": -0.26312627658295895
+      },
+      "Table 9: Low confidence AUROC": {
+        "all": 0.7058839740939783,
+        "excluded": 0.7071432095111243,
+        "change": 0.0012592354171460096
+      },
+      "Table 9: Rule (violating first) @ 10%": {
+        "all": 16.62718126031835,
+        "excluded": 16.69610616693001,
+        "change": 0.06892490661166306
+      },
+      "Table 9: Rule (violating first) @ 20%": {
+        "all": 27.257957386895818,
+        "excluded": 27.345872214347665,
+        "change": 0.08791482745184709
+      },
+      "Table 9: Rule (violating first) @ 30%": {
+        "all": 36.37093050407838,
+        "excluded": 36.242340119468714,
+        "change": -0.12859038460966588
+      },
+      "Table 9: Rule (violating first) AUROC": {
+        "all": 0.5627015295576685,
+        "excluded": 0.5632360092179539,
+        "change": 0.000534479660285414
+      },
+      "Table 9: Rule, then low confidence @ 10%": {
+        "all": 18.536585365853657,
+        "excluded": 18.472906403940886,
+        "change": -0.06367896191277111
+      },
+      "Table 9: Rule, then low confidence @ 20%": {
+        "all": 32.68292682926829,
+        "excluded": 32.51231527093596,
+        "change": -0.17061155833233244
+      },
+      "Table 9: Rule, then low confidence @ 30%": {
+        "all": 47.31707317073171,
+        "excluded": 47.53694581280788,
+        "change": 0.21987264207616875
+      },
+      "Table 9: Rule, then low confidence AUROC": {
+        "all": 0.7089534242800055,
+        "excluded": 0.7100220582535219,
+        "change": 0.0010686339735164196
+      }
+    },
+    "max_abs_change_points": 1.8774703557312264,
+    "max_abs_change_auroc": 0.0012592354171460096
+  },
+  "screening": {
+    "reviewer1": {
+      "polygons_removed": 4,
+      "audited_removed": 1,
+      "polygons_left": 1864,
+      "stats": {
+        "Table 12: Rule (flagged first), err @ 10%": {
+          "all": 40.70327856862047,
+          "excluded": 40.41901201232388,
+          "change": -0.28426655629658626
+        },
+        "Table 12: Rule (flagged first), err @ 20%": {
+          "all": 80.99666748950877,
+          "excluded": 80.85086717208434,
+          "change": -0.14580031742443111
+        },
+        "Table 12: Rule (flagged first), wrong @ 10%": {
+          "all": 35.156925363497905,
+          "excluded": 34.87812500682972,
+          "change": -0.27880035666818515
+        },
+        "Table 12: Rule (flagged first), wrong @ 20%": {
+          "all": 69.97803088242622,
+          "excluded": 69.77652062356985,
+          "change": -0.20151025885637353
+        },
+        "Table 12: Rule (flagged first), missing @ 10%": {
+          "all": 42.18646707412531,
+          "excluded": 41.90253053600832,
+          "change": -0.2839365381169898
+        },
+        "Table 12: Rule (flagged first), missing @ 20%": {
+          "all": 83.94323698437356,
+          "excluded": 83.81591558872441,
+          "change": -0.12732139564914746
+        },
+        "Table 12: Low model probability, err @ 10%": {
+          "all": 14.37806851531858,
+          "excluded": 13.97666770519611,
+          "change": -0.4014008101224693
+        },
+        "Table 12: Low model probability, err @ 20%": {
+          "all": 36.23417171800287,
+          "excluded": 35.851651838774075,
+          "change": -0.38251987922879493
+        },
+        "Table 12: Low model probability, wrong @ 10%": {
+          "all": 25.105891580021538,
+          "excluded": 25.040705133108517,
+          "change": -0.065186446913021
+        },
+        "Table 12: Low model probability, wrong @ 20%": {
+          "all": 41.245393310035375,
+          "excluded": 39.34967949488481,
+          "change": -1.8957138151505646
+        },
+        "Table 12: Low model probability, missing @ 10%": {
+          "all": 11.509267472506973,
+          "excluded": 11.01437945517933,
+          "change": -0.49488801732764287
+        },
+        "Table 12: Low model probability, missing @ 20%": {
+          "all": 34.8940864423346,
+          "excluded": 34.915089007037004,
+          "change": 0.0210025647024068
+        },
+        "Table 12: Host gap (model), err @ 10%": {
+          "all": 43.512575770043064,
+          "excluded": 43.44099421885278,
+          "change": -0.07158155119028464
+        },
+        "Table 12: Host gap (model), err @ 20%": {
+          "all": 59.02575495762363,
+          "excluded": 58.92865302731333,
+          "change": -0.09710193031030201
+        },
+        "Table 12: Host gap (model), wrong @ 10%": {
+          "all": 16.139501730013844,
+          "excluded": 16.097596156998332,
+          "change": -0.04190557301551223
+        },
+        "Table 12: Host gap (model), wrong @ 20%": {
+          "all": 30.485725490026155,
+          "excluded": 30.406570518774632,
+          "change": -0.07915497125152271
+        },
+        "Table 12: Host gap (model), missing @ 10%": {
+          "all": 50.832598003572464,
+          "excluded": 50.76192270647866,
+          "change": -0.07067529709380693
+        },
+        "Table 12: Host gap (model), missing @ 20%": {
+          "all": 66.65784077826956,
+          "excluded": 66.56516279434467,
+          "change": -0.09267798392488658
+        },
+        "Table 12: Model combined, err @ 10%": {
+          "all": 38.34151604084954,
+          "excluded": 38.02660943215518,
+          "change": -0.3149066086943577
+        },
+        "Table 12: Model combined, err @ 20%": {
+          "all": 65.83641899119559,
+          "excluded": 65.35036521618721,
+          "change": -0.4860537750083722
+        },
+        "Table 12: Model combined, wrong @ 10%": {
+          "all": 40.647633986701535,
+          "excluded": 39.945886759958825,
+          "change": -0.701747226742711
+        },
+        "Table 12: Model combined, wrong @ 20%": {
+          "all": 68.14456286005844,
+          "excluded": 67.9676282184374,
+          "change": -0.17693464162104533
+        },
+        "Table 12: Model combined, missing @ 10%": {
+          "all": 37.724821159883966,
+          "excluded": 37.512741622712205,
+          "change": -0.21207953717176053
+        },
+        "Table 12: Model combined, missing @ 20%": {
+          "all": 65.21918234420617,
+          "excluded": 64.64961854126999,
+          "change": -0.5695638029361874
+        },
+        "Table 12: Rule, then model combined, err @ 10%": {
+          "all": 46.539537562741714,
+          "excluded": 46.08522864956555,
+          "change": -0.4543089131761633
+        },
+        "Table 12: Rule, then model combined, err @ 20%": {
+          "all": 80.97122795468881,
+          "excluded": 80.83802402464777,
+          "change": -0.13320393004104858
+        },
+        "Table 12: Rule, then model combined, wrong @ 10%": {
+          "all": 48.41850519004153,
+          "excluded": 48.29278847099499,
+          "change": -0.1257167190465367
+        },
+        "Table 12: Rule, then model combined, wrong @ 20%": {
+          "all": 69.93784083006,
+          "excluded": 69.75625001365944,
+          "change": -0.18159081640055774
+        },
+        "Table 12: Rule, then model combined, missing @ 10%": {
+          "all": 46.037069890027894,
+          "excluded": 45.494176010523326,
+          "change": -0.5428938795045681
+        },
+        "Table 12: Rule, then model combined, missing @ 20%": {
+          "all": 83.92174198703,
+          "excluded": 83.80506107201664,
+          "change": -0.11668091501336164
+        }
+      },
+      "max_abs_change_points": 1.8957138151505646
+    },
+    "reviewer2": {
+      "polygons_removed": 4,
+      "audited_removed": 1,
+      "polygons_left": 1864,
+      "stats": {
+        "Table 12: Rule (flagged first), err @ 10%": {
+          "all": 38.99025517967926,
+          "excluded": 38.70765277490623,
+          "change": -0.28260240477303
+        },
+        "Table 12: Rule (flagged first), err @ 20%": {
+          "all": 77.59349760037458,
+          "excluded": 77.43044274448417,
+          "change": -0.16305485589040813
+        },
+        "Table 12: Rule (flagged first), wrong @ 10%": {
+          "all": 35.331563444694204,
+          "excluded": 35.05375293197811,
+          "change": -0.27781051271609414
+        },
+        "Table 12: Rule (flagged first), wrong @ 20%": {
+          "all": 70.32497480815441,
+          "excluded": 70.12754104769351,
+          "change": -0.19743376046089622
+        },
+        "Table 12: Rule (flagged first), missing @ 10%": {
+          "all": 39.84159406958497,
+          "excluded": 39.55852632728861,
+          "change": -0.28306774229636034
+        },
+        "Table 12: Rule (flagged first), missing @ 20%": {
+          "all": 79.28480601699043,
+          "excluded": 79.13104926807952,
+          "change": -0.15375674891090796
+        },
+        "Table 12: Low model probability, err @ 10%": {
+          "all": 14.28801357836825,
+          "excluded": 13.921173366413646,
+          "change": -0.3668402119546048
+        },
+        "Table 12: Low model probability, err @ 20%": {
+          "all": 35.20572398454875,
+          "excluded": 34.846683600634044,
+          "change": -0.35904038391470294
+        },
+        "Table 12: Low model probability, wrong @ 10%": {
+          "all": 25.230602278893112,
+          "excluded": 25.166796976804793,
+          "change": -0.06380530208831914
+        },
+        "Table 12: Low model probability, wrong @ 20%": {
+          "all": 43.25246104953104,
+          "excluded": 41.34545217617931,
+          "change": -1.9070088733517352
+        },
+        "Table 12: Low model probability, missing @ 10%": {
+          "all": 11.741788864238949,
+          "excluded": 11.302436093511036,
+          "change": -0.439352770727913
+        },
+        "Table 12: Low model probability, missing @ 20%": {
+          "all": 33.333333333333336,
+          "excluded": 33.333333333333336,
+          "change": 0.0
+        },
+        "Table 12: Host gap (model), err @ 10%": {
+          "all": 40.14251433922509,
+          "excluded": 40.0658160301661,
+          "change": -0.07669830905899033
+        },
+        "Table 12: Host gap (model), err @ 20%": {
+          "all": 55.110909516563254,
+          "excluded": 55.00561183802464,
+          "change": -0.10529767853861216
+        },
+        "Table 12: Host gap (model), wrong @ 10%": {
+          "all": 16.219672893574142,
+          "excluded": 16.17865519937451,
+          "change": -0.041017694199631194
+        },
+        "Table 12: Host gap (model), wrong @ 20%": {
+          "all": 30.63715991008449,
+          "excluded": 30.559682043262963,
+          "change": -0.0774778668215248
+        },
+        "Table 12: Host gap (model), missing @ 10%": {
+          "all": 45.70910665007305,
+          "excluded": 45.62835311824825,
+          "change": -0.08075353182480427
+        },
+        "Table 12: Host gap (model), missing @ 20%": {
+          "all": 60.805692332665984,
+          "excluded": 60.69826790959629,
+          "change": -0.1074244230696948
+        },
+        "Table 12: Model combined, err @ 10%": {
+          "all": 35.833430879082286,
+          "excluded": 35.53860517929987,
+          "change": -0.2948256997824146
+        },
+        "Table 12: Model combined, err @ 20%": {
+          "all": 62.25491630574738,
+          "excluded": 61.796428114323994,
+          "change": -0.4584881914233847
+        },
+        "Table 12: Model combined, wrong @ 10%": {
+          "all": 40.849546546779315,
+          "excluded": 40.14703327252193,
+          "change": -0.7025132742573845
+        },
+        "Table 12: Model combined, wrong @ 20%": {
+          "all": 68.48306332842415,
+          "excluded": 68.30987750847015,
+          "change": -0.17318581995399995
+        },
+        "Table 12: Model combined, missing @ 10%": {
+          "all": 34.666233789657845,
+          "excluded": 34.46545327280525,
+          "change": -0.20078051685259624
+        },
+        "Table 12: Model combined, missing @ 20%": {
+          "all": 60.805692332665984,
+          "excluded": 60.27965916539218,
+          "change": -0.5260331672738019
+        },
+        "Table 12: Rule, then model combined, err @ 10%": {
+          "all": 43.20423153458972,
+          "excluded": 42.78214254068584,
+          "change": -0.422088993903877
+        },
+        "Table 12: Rule, then model combined, err @ 20%": {
+          "all": 77.56350228257051,
+          "excluded": 77.41530554981246,
+          "change": -0.148196732758052
+        },
+        "Table 12: Rule, then model combined, wrong @ 10%": {
+          "all": 50.46120455778621,
+          "excluded": 50.333593953609586,
+          "change": -0.12761060417662407
+        },
+        "Table 12: Rule, then model combined, wrong @ 20%": {
+          "all": 70.28524920548794,
+          "excluded": 70.10750586395622,
+          "change": -0.17774334153172333
+        },
+        "Table 12: Rule, then model combined, missing @ 10%": {
+          "all": 41.51561062713057,
+          "excluded": 41.02365693200302,
+          "change": -0.49195369512754894
+        },
+        "Table 12: Rule, then model combined, missing @ 20%": {
+          "all": 79.25707483361289,
+          "excluded": 79.11705265457722,
+          "change": -0.14002217903566816
+        }
+      },
+      "max_abs_change_points": 1.9070088733517352
+    }
+  }
+}

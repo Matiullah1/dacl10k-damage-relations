@@ -1,0 +1,5 @@
+source,ER blobs,ER inside Spalling|Cavity|Rockpocket: violated %,ER inside Spalling: violated %,Rust within 5% of ER: violated %,ER inside Rust: violated %
+Labels (validation),240,19.2,20.0,2.1,2.1
+Model: all blobs,198,7.6,7.6,2.0,3.5
+Model: blobs overlapping true ER,130,5.4,5.4,0.0,0.0
+Model: false-positive blobs,68,11.8,11.8,5.9,10.3

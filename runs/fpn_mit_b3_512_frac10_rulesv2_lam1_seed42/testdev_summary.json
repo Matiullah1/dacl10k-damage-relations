@@ -1,0 +1,9 @@
+{
+  "encoder": "mit_b3",
+  "images": 1012,
+  "images_with_er": 129,
+  "er_blobs": 261,
+  "outside_host_pct": 9.96168582375479,
+  "no_rust_near_pct": 1.5325670498084292,
+  "images_flagged": 18
+}

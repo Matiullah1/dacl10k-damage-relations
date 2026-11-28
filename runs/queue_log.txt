@@ -1,0 +1,57 @@
+2026-10-19 22:03  START  fpn_mit_b3_512  {'TRAIN_FRACTION': 1.0}
+2026-10-19 22:05  DONE   fpn_mit_b3_512  (2 min)
+2026-10-19 22:05  START  fpn_mit_b3_512_frac10_baseline_seed43  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': False, 'SEED': 43}
+2026-10-19 22:39  DONE   fpn_mit_b3_512_frac10_baseline_seed43  (35 min)
+2026-10-19 22:39  START  fpn_mit_b3_512_frac10_rulesv2_lam5_seed43  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': True, 'SEED': 43, 'RULE_LAMBDA': 5.0}
+2026-10-19 23:13  DONE   fpn_mit_b3_512_frac10_rulesv2_lam5_seed43  (33 min)
+2026-10-19 23:13  START  fpn_mit_b3_512_frac10_baseline_seed44  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': False, 'SEED': 44}
+2026-10-19 23:48  DONE   fpn_mit_b3_512_frac10_baseline_seed44  (35 min)
+2026-10-19 23:48  START  fpn_mit_b3_512_frac10_rulesv2_lam5_seed44  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': True, 'SEED': 44, 'RULE_LAMBDA': 5.0}
+2026-10-20 00:20  DONE   fpn_mit_b3_512_frac10_rulesv2_lam5_seed44  (32 min)
+2026-10-20 00:20  START  fpn_mit_b3_512_frac10_rulesv2_lam1_seed42  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': True, 'SEED': 42, 'RULE_LAMBDA': 1.0}
+2026-10-20 00:55  DONE   fpn_mit_b3_512_frac10_rulesv2_lam1_seed42  (35 min)
+2026-10-20 01:07  SKIP   fpn_mit_b3_512 (already finished)
+2026-10-20 01:07  SKIP   fpn_mit_b3_512_frac10_baseline_seed43 (already finished)
+2026-10-20 01:07  SKIP   fpn_mit_b3_512_frac10_rulesv2_lam5_seed43 (already finished)
+2026-10-20 01:07  SKIP   fpn_mit_b3_512_frac10_baseline_seed44 (already finished)
+2026-10-20 01:07  SKIP   fpn_mit_b3_512_frac10_rulesv2_lam5_seed44 (already finished)
+2026-10-20 01:07  SKIP   fpn_mit_b3_512_frac10_rulesv2_lam1_seed42 (already finished)
+2026-10-20 01:07  START  fpn_mit_b3_512_frac10_rulesv2_lam1_seed43  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': True, 'SEED': 43, 'RULE_LAMBDA': 1.0}
+2026-10-20 03:01  DONE   fpn_mit_b3_512_frac10_rulesv2_lam1_seed43  (114 min)
+2026-10-20 03:01  START  fpn_mit_b3_512_frac10_rulesv2_lam1_seed44  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': True, 'SEED': 44, 'RULE_LAMBDA': 1.0}
+2026-10-20 12:29  SKIP   fpn_mit_b3_512 (already finished)
+2026-10-20 12:29  SKIP   fpn_mit_b3_512_frac10_baseline_seed43 (already finished)
+2026-10-20 12:29  SKIP   fpn_mit_b3_512_frac10_rulesv2_lam5_seed43 (already finished)
+2026-10-20 12:29  SKIP   fpn_mit_b3_512_frac10_baseline_seed44 (already finished)
+2026-10-20 12:29  SKIP   fpn_mit_b3_512_frac10_rulesv2_lam5_seed44 (already finished)
+2026-10-20 12:29  SKIP   fpn_mit_b3_512_frac10_rulesv2_lam1_seed42 (already finished)
+2026-10-20 12:29  SKIP   fpn_mit_b3_512_frac10_rulesv2_lam1_seed43 (already finished)
+2026-10-20 12:29  START  fpn_mit_b3_512_frac10_rulesv2_lam1_seed44  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': True, 'SEED': 44, 'RULE_LAMBDA': 1.0}
+2026-10-20 13:01  DONE   fpn_mit_b3_512_frac10_rulesv2_lam1_seed44  (32 min)
+2026-10-20 13:42  START  fpn_mit_b3_512  {'TRAIN_FRACTION': 1.0}
+2026-10-20 13:44  DONE   fpn_mit_b3_512  (2 min)
+2026-10-20 13:44  START  fpn_mit_b3_512_frac10  {'TRAIN_FRACTION': 0.1}
+2026-10-20 13:45  DONE   fpn_mit_b3_512_frac10  (1 min)
+2026-10-20 13:45  START  fpn_mit_b3_512_frac10_baseline_seed43  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': False, 'SEED': 43}
+2026-10-20 13:47  DONE   fpn_mit_b3_512_frac10_baseline_seed43  (1 min)
+2026-10-20 13:47  START  fpn_mit_b3_512_frac10_baseline_seed44  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': False, 'SEED': 44}
+2026-10-20 13:48  DONE   fpn_mit_b3_512_frac10_baseline_seed44  (1 min)
+2026-10-20 13:48  START  fpn_resnext50_32x4d_512  {'TRAIN_FRACTION': 1.0, 'ENCODER': 'resnext50_32x4d'}
+2026-10-20 14:04  SKIP   fpn_mit_b3_512 (already finished)
+2026-10-20 14:04  SKIP   fpn_mit_b3_512_frac10 (already finished)
+2026-10-20 14:04  SKIP   fpn_mit_b3_512_frac10_baseline_seed43 (already finished)
+2026-10-20 14:04  SKIP   fpn_mit_b3_512_frac10_baseline_seed44 (already finished)
+2026-10-20 14:04  START  fpn_resnext50_32x4d_512  {'TRAIN_FRACTION': 1.0, 'ENCODER': 'resnext50_32x4d'}
+2026-10-20 14:56  DONE   fpn_resnext50_32x4d_512  (52 min)
+2026-10-20 14:56  START  fpn_mit_b3_512_frac10_rulesv2_lam5_seed42  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': True, 'SEED': 42, 'RULE_LAMBDA': 5.0}
+2026-10-20 14:57  DONE   fpn_mit_b3_512_frac10_rulesv2_lam5_seed42  (1 min)
+2026-10-20 14:57  START  fpn_mit_b3_512_frac10_rulesv2_lam5_seed43  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': True, 'SEED': 43, 'RULE_LAMBDA': 5.0}
+2026-10-20 14:58  DONE   fpn_mit_b3_512_frac10_rulesv2_lam5_seed43  (1 min)
+2026-10-20 14:58  START  fpn_mit_b3_512_frac10_rulesv2_lam5_seed44  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': True, 'SEED': 44, 'RULE_LAMBDA': 5.0}
+2026-10-20 14:59  DONE   fpn_mit_b3_512_frac10_rulesv2_lam5_seed44  (1 min)
+2026-10-20 14:59  START  fpn_mit_b3_512_frac10_rulesv2_lam1_seed42  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': True, 'SEED': 42, 'RULE_LAMBDA': 1.0}
+2026-10-20 15:00  DONE   fpn_mit_b3_512_frac10_rulesv2_lam1_seed42  (1 min)
+2026-10-20 15:00  START  fpn_mit_b3_512_frac10_rulesv2_lam1_seed43  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': True, 'SEED': 43, 'RULE_LAMBDA': 1.0}
+2026-10-20 15:02  DONE   fpn_mit_b3_512_frac10_rulesv2_lam1_seed43  (1 min)
+2026-10-20 15:02  START  fpn_mit_b3_512_frac10_rulesv2_lam1_seed44  {'TRAIN_FRACTION': 0.1, 'USE_RULE_LOSS': True, 'SEED': 44, 'RULE_LAMBDA': 1.0}
+2026-10-20 15:03  DONE   fpn_mit_b3_512_frac10_rulesv2_lam1_seed44  (1 min)

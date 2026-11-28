@@ -1,0 +1,31 @@
+case,card_id,review_id,image,region,group,note_reviewer1,note_reviewer2
+a,A073,R412,dacl10k_v2_train_0624,4,control,,
+a,A444,R149,dacl10k_v2_train_4262,1,control,,
+a,A188,R275,dacl10k_v2_train_5708,6,control,,
+a,A271,R094,dacl10k_v2_train_5786,1,control,,
+a,A210,R472,dacl10k_v2_train_0310,1,control,,
+b,A468,R129,dacl10k_v2_train_0550,0,flagged,thin cover,thin cover
+b,A329,R122,dacl10k_v2_train_5671,1,flagged,thin cover,thin cover
+b,A306,R438,dacl10k_v2_train_0201,0,flagged,thin cover,thin cover
+b,A286,R065,dacl10k_v2_train_1864,0,flagged,thin cover,thin cover
+b,A374,R173,dacl10k_v2_train_2902,0,flagged,thin cover,thin cover
+c,A216,R330,dacl10k_v2_train_1804,0,flagged,spalling,spalling
+c,A208,R313,dacl10k_v2_train_3999,0,flagged,spalling,spalling
+c,A167,R408,dacl10k_v2_train_1705,5,flagged,spalling,spalling
+c,A213,R205,dacl10k_v2_train_0456,1,flagged,spalling,spalling
+c,A422,R459,dacl10k_v2_train_5669,0,flagged,spalling,spalling
+d,A255,R030,dacl10k_v2_train_0427,0,flagged,Spalling; labelled as erosion,Spalling; labelled as erosion
+d,A003,R099,dacl10k_v2_train_0416,0,flagged,Spalling; labelled as erosion,Spalling; labelled as erosion
+d,A238,R364,dacl10k_v2_validation_0068,0,flagged,Spalling; labelled as erosion,spalling; labelled as erosion
+d,A196,R219,dacl10k_v2_train_4281,0,flagged,rock pocket; labelled as erosion,rock pocket; labelled as erosion
+d,A027,R428,dacl10k_v2_train_0496,0,flagged,Spalling; labelled as erosion,Spalling; labelled as erosion
+e,A280,R298,dacl10k_v2_train_1186,0,flagged,rust,rust
+e,A356,R345,dacl10k_v2_train_0396,0,flagged,rust,rust
+e,A281,R317,dacl10k_v2_train_0688,0,flagged,rust stain,rust stain
+e,A301,R197,dacl10k_v2_train_3527,0,flagged,rust,rust
+e,A383,R107,dacl10k_v2_train_6728,3,flagged,rust,rust
+f,A038,R318,dacl10k_v2_train_5393,0,flagged,Base Plate,Steel Plate
+f,A055,R326,dacl10k_v2_train_5658,0,flagged,Base Plate,Steel Plate
+f,A065,R190,dacl10k_v2_train_0312,1,flagged,Base Plate,Steel Plate
+f,A477,R174,dacl10k_v2_validation_0179,0,flagged,nail / tie wire,nail / tie wire
+f,A113,R289,dacl10k_v2_train_0619,0,flagged,Steel Angle,Steel Plate

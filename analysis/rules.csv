@@ -1,0 +1,11 @@
+rule,A_regions,A_regions_with_B_in_image,inside50,touch,near_1pct,near_2.5pct,near_5pct,near_10pct,cond_inside50,null_inside50,cond_near_5pct,null_near_5pct,spatial_lift_inside50,spatial_lift_near_5pct,cond_touch,null_touch,spatial_lift_touch
+"ExposedRebars inside Spalling|Cavity|Rockpocket",1753,1617,0.814,0.835,0.842,0.849,0.865,0.882,0.882,0.111,0.938,0.429,7.96,2.18,0.905,0.263,3.44
+"ExposedRebars inside Spalling",1753,1594,0.804,0.824,0.831,0.837,0.855,0.868,0.884,0.103,0.940,0.391,8.62,2.40,0.906,0.246,3.69
+"ExposedRebars near Rust",1753,1732,0.969,0.974,0.975,0.978,0.979,0.982,0.981,0.071,0.991,0.374,13.87,2.65,0.986,0.217,4.55
+"Efflorescence near Crack|ACrack|Wetspot|EJoint|Drainage|JTape",3450,2347,0.104,0.248,0.280,0.322,0.367,0.443,0.153,0.120,0.539,0.474,1.27,1.14,0.364,0.362,1.01
+"Efflorescence near Crack|ACrack",3450,1311,0.047,0.125,0.143,0.165,0.186,0.233,0.123,0.056,0.490,0.416,2.19,1.18,0.330,0.303,1.09
+"Efflorescence near Wetspot",3450,749,0.056,0.099,0.107,0.116,0.129,0.148,0.258,0.194,0.593,0.513,1.33,1.16,0.457,0.412,1.11
+"Wetspot near Crack|ACrack|EJoint|Drainage|JTape",1443,902,0.034,0.291,0.332,0.373,0.403,0.459,0.054,0.064,0.645,0.569,0.84,1.13,0.466,0.475,0.98
+"Rust near ExposedRebars|Bearing|PEquipment|Drainage|EJoint",12837,8712,0.296,0.352,0.365,0.383,0.410,0.457,0.437,0.166,0.604,0.375,2.62,1.61,0.518,0.272,1.90
+"Spalling near ExposedRebars",8484,1981,0.005,0.107,0.109,0.113,0.120,0.136,0.020,0.011,0.513,0.337,1.76,1.52,0.457,0.224,2.04
+"Spalling near Rust",8484,5522,0.029,0.219,0.240,0.272,0.311,0.378,0.045,0.048,0.477,0.346,0.94,1.38,0.336,0.223,1.50

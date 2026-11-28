@@ -1,0 +1,85 @@
+{
+  "val_mIoU": 0.4225619881937844,
+  "per_class_iou": {
+    "Crack": 0.30019808396329933,
+    "ACrack": 0.5111920543041777,
+    "Wetspot": 0.280991002324866,
+    "Efflorescence": 0.38157166720431196,
+    "Rust": 0.4794371630584792,
+    "Rockpocket": 0.10872361527871122,
+    "Hollowareas": 0.5936169511290199,
+    "Cavity": 0.12132759137929569,
+    "Spalling": 0.4356945919340301,
+    "Graffiti": 0.6050711349605512,
+    "Weathering": 0.40397513703415705,
+    "Restformwork": 0.3355543958399344,
+    "ExposedRebars": 0.45098202875859134,
+    "Bearing": 0.6765827619932753,
+    "EJoint": 0.5544892517565315,
+    "Drainage": 0.5983530165521698,
+    "PEquipment": 0.7155373038727714,
+    "JTape": 0.3786793784935848,
+    "WConccor": 0.0967006458441445
+  },
+  "rule_checks": [
+    {
+      "rule": "ER inside Spalling|Cavity|Rockpocket",
+      "labels_violated_pct": 19.166666666666664,
+      "model_violated_pct": 7.446808510638303,
+      "room_to_improve": false
+    },
+    {
+      "rule": "Rust within 5% of ER",
+      "labels_violated_pct": 2.083333333333337,
+      "model_violated_pct": 1.4184397163120588,
+      "room_to_improve": false
+    }
+  ],
+  "er_recall": [
+    {
+      "labelled ER blobs": "all",
+      "n": 240,
+      "found %": 74.6,
+      "pixels covered %": 59.7
+    },
+    {
+      "labelled ER blobs": "inside Spalling|Cavity|Rockpocket",
+      "n": 194,
+      "found %": 82.5,
+      "pixels covered %": 63.9
+    },
+    {
+      "labelled ER blobs": "outside (the label breaks the rule)",
+      "n": 46,
+      "found %": 41.3,
+      "pixels covered %": 39.6
+    }
+  ],
+  "posthoc": [
+    {
+      "rule applied after prediction": "none",
+      "ER IoU %": 45.1,
+      "ER precision %": 64.81,
+      "ER recall %": 59.72,
+      "ER blobs": 282,
+      "false-positive blobs": 107
+    },
+    {
+      "rule applied after prediction": "drop_rule_breaking_regions",
+      "ER IoU %": 42.84,
+      "ER precision %": 64.49,
+      "ER recall %": 56.06,
+      "ER blobs": 261,
+      "false-positive blobs": 94
+    },
+    {
+      "rule applied after prediction": "keep_only_pixels_inside_host",
+      "ER IoU %": 42.62,
+      "ER precision %": 64.42,
+      "ER recall %": 55.73,
+      "ER blobs": 269,
+      "false-positive blobs": 95
+    }
+  ],
+  "verdict": "BASELINE ALREADY CONSISTENT"
+}

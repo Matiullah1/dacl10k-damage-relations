@@ -1,0 +1,24 @@
+{
+  "polygons, 1024 px long side": {
+    "regions": 2000,
+    "empty": 0,
+    "violating_pct": 18.6,
+    "same_flag_as_1024_pct": 100.0
+  },
+  "polygons, 640 px long side": {
+    "regions": 2000,
+    "empty": 0,
+    "violating_pct": 18.6,
+    "same_flag_as_1024_pct": 99.9
+  },
+  "polygons, 512 x 512 px": {
+    "regions": 2000,
+    "empty": 0,
+    "violating_pct": 18.5,
+    "same_flag_as_1024_pct": 99.9
+  },
+  "components, 512 x 512 px": {
+    "regions": 1918,
+    "violating_pct": 18.717413972888426
+  }
+}

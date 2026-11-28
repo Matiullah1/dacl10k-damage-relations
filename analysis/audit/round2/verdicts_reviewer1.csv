@@ -1,0 +1,498 @@
+review_id,verdict,note
+R001,missing,rock pocket; labelled as erosion
+R002,ok,
+R003,wrong,nail / tie wire
+R004,ok,
+R005,missing,spalling
+R006,missing,spalling
+R007,missing,Spalling; labelled as erosion
+R008,missing,spalling
+R009,ok,thin cover
+R010,missing,spalling
+R011,missing,spalling
+R012,ok,
+R013,ok,
+R014,ok,thin cover
+R015,missing,spalling
+R016,missing,spalling
+R017,ok,
+R018,ok,thin cover
+R019,ok,
+R020,missing,spalling
+R021,ok,
+R022,ok,
+R023,missing,spalling
+R024,ok,
+R025,missing,spalling
+R026,ok,
+R027,wrong,Cavity
+R028,ok,thin cover
+R029,missing,spalling
+R030,missing,Spalling; labelled as erosion
+R031,ok,
+R032,missing,spalling
+R033,ok,
+R034,missing,spalling
+R035,missing,spalling
+R036,ok,
+R037,missing,spalling
+R038,missing,spalling
+R039,missing,spalling
+R040,ok,thin cover
+R041,ok,
+R042,missing,Spalling; labelled as erosion
+R043,ok,
+R044,ok,thin cover
+R045,ok,
+R046,ok,thin cover
+R047,ok,
+R048,ok,
+R049,ok,thin cover
+R050,missing,spalling
+R051,ok,thin cover
+R052,missing,spalling
+R053,ok,
+R054,ok,thin cover
+R055,ok,thin cover
+R056,wrong,No exposed Rebar seen
+R057,ok,thin cover
+R058,ok,
+R059,ok,spalling
+R060,ok,thin cover
+R061,missing,spalling
+R062,ok,thin cover
+R063,ok,thin cover
+R064,ok,
+R065,ok,thin cover
+R066,ok,
+R067,ok,
+R068,ok,thin cover
+R069,missing,spalling
+R070,missing,spalling
+R071,ok,thin cover
+R072,ok,thin cover
+R073,missing,spalling
+R074,wrong,rust
+R075,missing,spalling
+R076,missing,Spalling; labelled as erosion
+R077,missing,spalling
+R078,ok,
+R079,ok,
+R080,wrong,rust stain
+R081,ok,
+R082,ok,
+R083,ok,
+R084,ok,
+R085,ok,
+R086,ok,thin cover
+R087,unsure,thin cover
+R088,ok,
+R089,ok,
+R090,missing,spalling
+R091,missing,spalling
+R092,ok,thin cover
+R093,ok,thin cover
+R094,ok,
+R095,ok,thin cover
+R096,wrong,rust
+R097,ok,
+R098,wrong,nail / tie wire
+R099,missing,Spalling; labelled as erosion
+R100,ok,thin cover
+R101,missing,spalling
+R102,ok,
+R103,ok,
+R104,ok,
+R105,ok,
+R106,ok,thin cover
+R107,wrong,rust
+R108,missing,spalling
+R109,ok,thin cover
+R110,missing,spalling
+R111,ok,thin cover
+R112,missing,Spalling; labelled as erosion
+R113,missing,spalling
+R114,missing,spalling
+R115,ok,
+R116,wrong,rust
+R117,missing,spalling
+R118,ok,thin cover
+R119,wrong,Concrete Surface
+R120,missing,spalling
+R121,missing,spalling
+R122,ok,thin cover
+R123,missing,spalling
+R124,missing,spalling
+R125,ok,
+R126,missing,spalling
+R127,missing,spalling
+R128,missing,spalling
+R129,ok,thin cover
+R130,ok,thin cover
+R131,ok,
+R132,ok,thin cover
+R133,ok,
+R134,missing,spalling
+R135,ok,thin cover
+R136,missing,spalling
+R137,ok,
+R138,ok,
+R139,missing,spalling
+R140,missing,rust
+R141,wrong,rust
+R142,ok,
+R143,ok,
+R144,ok,thin cover
+R145,ok,
+R146,missing,spalling
+R147,ok,thin cover
+R148,ok,
+R149,ok,
+R150,ok,
+R151,missing,spalling
+R152,ok,thin cover
+R153,ok,
+R154,ok,
+R155,wrong,Steel Pipe
+R156,ok,
+R157,missing,spalling
+R158,ok,
+R159,missing,spalling
+R160,ok,
+R161,ok,thin cover
+R162,missing,spalling
+R163,ok,thin cover
+R164,ok,
+R165,ok,
+R166,ok,
+R167,ok,
+R168,ok,
+R169,ok,
+R170,ok,
+R171,missing,rock pocket
+R172,missing,spalling
+R173,ok,thin cover
+R174,wrong,nail / tie wire
+R175,missing,Spalling; labelled as erosion
+R176,ok,thin cover
+R177,ok,thin cover
+R178,missing,spalling
+R179,wrong,rust
+R180,wrong,Expansion Joint
+R181,ok,thin cover
+R182,wrong,nail / tie wire
+R183,missing,spalling
+R184,ok,thin cover
+R185,missing,spalling
+R186,ok,thin cover
+R187,missing,rock pocket
+R188,ok,
+R189,ok,
+R190,wrong,Base Plate
+R191,missing,spalling
+R192,missing,spalling
+R193,missing,rock pocket
+R194,missing,spalling
+R195,missing,spalling
+R196,wrong,rust
+R197,wrong,rust
+R198,wrong,rust stain
+R199,ok,
+R200,missing,spalling
+R201,ok,
+R202,ok,thin cover
+R203,missing,Spalling; labelled as erosion
+R204,ok,thin cover
+R205,missing,spalling
+R206,ok,
+R207,ok,thin cover
+R208,missing,Spalling; labelled as erosion
+R209,missing,spalling
+R210,ok,
+R211,ok,
+R212,ok,tendon cladding tube
+R213,wrong,rust
+R214,ok,
+R215,wrong,nail / tie wire
+R216,missing,spalling
+R217,missing,spalling
+R218,ok,
+R219,missing,rock pocket; labelled as erosion
+R220,missing,spalling
+R221,ok,
+R222,missing,spalling
+R223,ok,
+R224,missing,spalling
+R225,ok,
+R226,ok,
+R227,ok,
+R228,missing,spalling
+R229,ok,
+R230,missing,spalling
+R231,ok,thin cover
+R232,wrong,rust
+R233,ok,thin cover
+R234,ok,
+R235,ok,thin cover
+R236,ok,thin cover
+R237,missing,spalling
+R238,missing,spalling
+R239,ok,thin cover
+R240,ok,
+R241,missing,spalling
+R242,ok,
+R243,missing,spalling
+R244,missing,spalling
+R245,wrong,rust stain
+R246,missing,spalling
+R247,ok,thin cover
+R248,ok,thin cover
+R249,missing,spalling
+R250,ok,thin cover
+R251,ok,thin cover
+R252,missing,spalling
+R253,ok,thin cover
+R254,ok,
+R255,ok,
+R256,missing,rock pocket
+R257,missing,spalling
+R258,missing,spalling
+R259,ok,
+R260,ok,
+R261,missing,spalling
+R262,ok,thin cover
+R263,ok,thin cover
+R264,ok,thin cover
+R265,missing,Spalling; labelled as erosion
+R266,ok,
+R267,ok,
+R268,missing,spalling
+R269,ok,thin cover
+R270,ok,thin cover
+R271,wrong,rust stain
+R272,ok,thin cover
+R273,ok,thin cover
+R274,missing,Spalling; labelled as erosion
+R275,ok,
+R276,ok,
+R277,missing,spalling
+R278,ok,
+R279,missing,spalling
+R280,missing,rock pocket
+R281,ok,thin cover
+R282,ok,
+R283,ok,
+R284,missing,spalling
+R285,missing,spalling
+R286,ok,
+R287,ok,thin cover
+R288,missing,spalling
+R289,wrong,Steel Angle
+R290,ok,thin cover
+R291,ok,
+R292,ok,thin cover
+R293,ok,
+R294,missing,spalling
+R295,ok,thin cover
+R296,ok,thin cover
+R297,missing,spalling; labelled as erosion
+R298,wrong,rust
+R299,missing,rust
+R300,missing,Spalling; labelled as erosion
+R301,ok,thin cover
+R302,ok,
+R303,missing,spalling
+R304,ok,
+R305,ok,
+R306,ok,thin cover
+R307,ok,
+R308,missing,spalling
+R309,missing,exposed rebar but not rusted
+R310,missing,spalling
+R311,missing,Rust
+R312,wrong,nail / tie wire
+R313,missing,spalling
+R314,ok,
+R315,missing,spalling
+R316,missing,rock pocket
+R317,wrong,rust stain
+R318,wrong,Base Plate
+R319,ok,blurry
+R320,missing,spalling
+R321,missing,spalling
+R322,missing,spalling
+R323,ok,thin cover
+R324,ok,thin cover
+R325,missing,spalling
+R326,wrong,Base Plate
+R327,ok,thin cover
+R328,wrong,rust stain
+R329,ok,
+R330,missing,spalling
+R331,missing,spalling
+R332,ok,
+R333,missing,spalling
+R334,wrong,rust
+R335,missing,Spalling; labelled as erosion
+R336,missing,spalling
+R337,ok,
+R338,missing,spalling
+R339,ok,
+R340,missing,rust
+R341,missing,spalling
+R342,ok,thin cover
+R343,ok,
+R344,ok,
+R345,wrong,rust
+R346,unsure,blurry
+R347,ok,
+R348,ok,thin cover
+R349,wrong,rust
+R350,ok,thin cover
+R351,ok,
+R352,missing,spalling
+R353,ok,
+R354,ok,thin cover
+R355,missing,spalling
+R356,missing,rust
+R357,ok,
+R358,ok,
+R359,ok,thin cover
+R360,ok,
+R361,wrong,Concrete Surface
+R362,wrong,rust stain
+R363,ok,thin cover
+R364,missing,Spalling; labelled as erosion
+R365,missing,spalling
+R366,ok,
+R367,ok,
+R368,missing,spalling
+R369,ok,
+R370,ok,
+R371,missing,spalling
+R372,ok,thin cover
+R373,ok,thin cover
+R374,missing,spalling
+R375,ok,thin cover
+R376,ok,thin cover
+R377,missing,spalling
+R378,missing,spalling
+R379,ok,thin cover
+R380,missing,rock pocket
+R381,ok,
+R382,missing,spalling
+R383,ok,
+R384,ok,thin cover
+R385,ok,thin cover
+R386,missing,spalling
+R387,missing,spalling
+R388,ok,
+R389,ok,
+R390,ok,thin cover
+R391,ok,thin cover
+R392,missing,spalling
+R393,wrong,spalling
+R394,ok,
+R395,missing,spalling
+R396,missing,spalling
+R397,ok,thin cover
+R398,ok,
+R399,ok,
+R400,ok,
+R401,missing,spalling
+R402,missing,Spalling; labelled as erosion
+R403,ok,
+R404,missing,spalling
+R405,wrong,rust
+R406,missing,spalling
+R407,missing,spalling
+R408,missing,spalling
+R409,ok,
+R410,ok,
+R411,missing,spalling
+R412,ok,
+R413,missing,rock pocket
+R414,ok,
+R415,ok,thin cover
+R416,missing,spalling
+R417,wrong,rust stain
+R418,missing,Spalling; labelled as erosion
+R419,ok,thin cover
+R420,missing,spalling
+R421,ok,thin cover
+R422,missing,spalling
+R423,ok,
+R424,missing,spalling
+R425,missing,spalling
+R426,missing,Spalling; labelled as erosion
+R427,missing,spalling
+R428,missing,Spalling; labelled as erosion
+R429,missing,spalling
+R430,ok,
+R431,ok,
+R432,ok,
+R433,ok,
+R434,missing,spalling
+R435,missing,Spalling; labelled as erosion
+R436,ok,
+R437,missing,spalling
+R438,ok,thin cover
+R439,missing,spalling
+R440,ok,thin cover
+R441,ok,
+R442,ok,
+R443,ok,
+R444,missing,spalling
+R445,ok,
+R446,missing,spalling
+R447,missing,spalling
+R448,ok,
+R449,ok,
+R450,ok,
+R451,missing,spalling
+R452,wrong,Paint Spray
+R453,wrong,Steel Angle
+R454,missing,spalling
+R455,missing,spalling
+R456,wrong,rust
+R457,missing,spalling
+R458,ok,thin cover
+R459,missing,spalling
+R460,ok,thin cover
+R461,missing,spalling
+R462,ok,thin cover
+R463,missing,spalling
+R464,ok,thin cover
+R465,missing,spalling
+R466,missing,spalling
+R467,ok,thin cover
+R468,ok,thin cover
+R469,missing,spalling
+R470,missing,rock pocket; labelled as erosion
+R471,ok,
+R472,ok,
+R473,ok,
+R474,missing,spalling
+R475,missing,spalling
+R476,missing,spalling
+R477,ok,
+R478,ok,
+R479,missing,rock pocket
+R480,ok,
+R481,ok,thin cover
+R482,ok,
+R483,missing,rust
+R484,missing,spalling
+R485,ok,thin cover
+R486,missing,spalling
+R487,missing,Spalling; labelled as erosion
+R488,ok,
+R489,ok,
+R490,ok,
+R491,missing,spalling
+R492,missing,spalling
+R493,ok,
+R494,missing,spalling
+R495,ok,
+R496,missing,spalling
+R497,ok,thin cover

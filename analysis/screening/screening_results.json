@@ -1,0 +1,850 @@
+{
+  "verdicts": "round2/verdicts_reviewer1.csv",
+  "within_fold_auroc": {
+    "Low confidence": 0.7118068989467138,
+    "Rule (violating first)": 0.5668474520502007,
+    "Learned, without rule": 0.6927370399902866,
+    "Learned, with rule flag": 0.7071909745933407,
+    "Learned, with rule": 0.7049962743634696
+  },
+  "check_vs_paper": {
+    "fpn_mit_b3_512": {
+      "stored": {
+        "regions": 282,
+        "violating": 21,
+        "false_positive": 107
+      },
+      "now": {
+        "regions": 282,
+        "violating": 21,
+        "false_positive": 107
+      },
+      "identical": true
+    },
+    "fpn_resnext50_32x4d_512": {
+      "stored": {
+        "regions": 228,
+        "violating": 12,
+        "false_positive": 85
+      },
+      "now": {
+        "regions": 228,
+        "violating": 12,
+        "false_positive": 85
+      },
+      "identical": true
+    },
+    "fpn_mit_b3_512_frac10": {
+      "stored": {
+        "regions": 210,
+        "violating": 30,
+        "false_positive": 76
+      },
+      "now": {
+        "regions": 210,
+        "violating": 30,
+        "false_positive": 76
+      },
+      "identical": true
+    },
+    "fpn_mit_b3_512_frac10_baseline_seed43": {
+      "stored": {
+        "regions": 189,
+        "violating": 25,
+        "false_positive": 67
+      },
+      "now": {
+        "regions": 189,
+        "violating": 25,
+        "false_positive": 67
+      },
+      "identical": true
+    },
+    "fpn_mit_b3_512_frac10_baseline_seed44": {
+      "stored": {
+        "regions": 209,
+        "violating": 25,
+        "false_positive": 75
+      },
+      "now": {
+        "regions": 209,
+        "violating": 25,
+        "false_positive": 75
+      },
+      "identical": true
+    }
+  },
+  "fp_recall": {
+    "Random": {
+      "0.05": 4.831944996708877,
+      "0.1": 10.017075556487786,
+      "0.2": 20.03415111297557,
+      "0.3": 30.05284267106571,
+      "rule": 10.03235070793042
+    },
+    "Low confidence": {
+      "0.05": 8.292682926829269,
+      "0.1": 16.097560975609756,
+      "0.2": 30.975609756097562,
+      "0.3": 48.292682926829265,
+      "rule": 14.634146341463415
+    },
+    "Small area": {
+      "0.05": 7.073170731707317,
+      "0.1": 14.471544715447154,
+      "0.2": 30.24390243902439,
+      "0.3": 43.90243902439025,
+      "rule": 14.75609756097561
+    },
+    "Rule (violating first)": {
+      "0.05": 8.737398373983739,
+      "0.1": 16.62718126031835,
+      "0.2": 27.257957386895818,
+      "0.3": 36.37093050407838,
+      "rule": 18.048780487804876
+    },
+    "Rule, then low confidence": {
+      "0.05": 9.75609756097561,
+      "0.1": 18.536585365853657,
+      "0.2": 32.68292682926829,
+      "0.3": 47.31707317073171,
+      "rule": 18.048780487804876
+    },
+    "Soft rule (low host probability)": {
+      "0.05": 9.75609756097561,
+      "0.1": 17.073170731707318,
+      "0.2": 27.804878048780488,
+      "0.3": 38.53658536585366,
+      "rule": 18.048780487804876
+    },
+    "Learned, without rule": {
+      "0.05": 5.609756097560975,
+      "0.1": 13.658536585365853,
+      "0.2": 27.804878048780488,
+      "0.3": 44.8780487804878,
+      "rule": 13.902439024390244
+    },
+    "Learned, with rule flag": {
+      "0.05": 8.292682926829269,
+      "0.1": 17.804878048780488,
+      "0.2": 31.951219512195124,
+      "0.3": 46.09756097560975,
+      "rule": 17.073170731707318
+    },
+    "Learned, with rule": {
+      "0.05": 8.292682926829269,
+      "0.1": 17.073170731707318,
+      "0.2": 31.951219512195124,
+      "0.3": 46.09756097560975,
+      "rule": 16.829268292682926
+    }
+  },
+  "auroc": {
+    "Low confidence": 0.7058839740939783,
+    "Small area": 0.6778954802259887,
+    "Rule (violating first)": 0.5627015295576685,
+    "Rule, then low confidence": 0.7089534242800055,
+    "Soft rule (low host probability)": 0.5702287446603279,
+    "Learned, without rule": 0.643774975885352,
+    "Learned, with rule flag": 0.6571138211382115,
+    "Learned, with rule": 0.6552328785999725
+  },
+  "differences": {
+    "Rule, then low confidence minus Low confidence @ 0.1": {
+      "points": 2.439024390243901,
+      "ci": [
+        -1.3304508499630447,
+        6.521853546910754
+      ]
+    },
+    "Rule (violating first) minus Low confidence @ 0.1": {
+      "points": 0.5296202847085922,
+      "ci": [
+        -3.5756952752495548,
+        4.8648350690660385
+      ]
+    },
+    "Learned, with rule flag minus Learned, without rule @ 0.1": {
+      "points": 4.146341463414634,
+      "ci": [
+        0.7894607079829763,
+        7.9122329283619575
+      ]
+    },
+    "Learned, with rule minus Learned, without rule @ 0.1": {
+      "points": 3.4146341463414647,
+      "ci": [
+        0.5289963754530678,
+        7.624649403586785
+      ]
+    },
+    "Rule, then low confidence minus Low confidence @ 0.2": {
+      "points": 1.707317073170728,
+      "ci": [
+        -2.216885604816644,
+        5.432165861513682
+      ]
+    },
+    "Rule (violating first) minus Low confidence @ 0.2": {
+      "points": -3.717652369201744,
+      "ci": [
+        -9.542997457741889,
+        1.3849424348828048
+      ]
+    },
+    "Learned, with rule flag minus Learned, without rule @ 0.2": {
+      "points": 4.146341463414636,
+      "ci": [
+        0.37444472382868393,
+        8.152297057664518
+      ]
+    },
+    "Learned, with rule minus Learned, without rule @ 0.2": {
+      "points": 4.146341463414636,
+      "ci": [
+        0.207889424694402,
+        8.158172720533726
+      ]
+    },
+    "Rule (violating first) minus Low confidence @ rule": {
+      "points": 3.414634146341461,
+      "ci": [
+        -1.4799545846057471,
+        7.425775402473933
+      ]
+    },
+    "Learned, with rule flag minus Learned, without rule @ rule": {
+      "points": 3.170731707317074,
+      "ci": [
+        0.0,
+        7.861723553105787
+      ]
+    },
+    "Learned, with rule minus Learned, without rule @ rule": {
+      "points": 2.926829268292682,
+      "ci": [
+        -0.0038461538461503787,
+        7.716384863123986
+      ]
+    },
+    "AUROC Learned, with rule flag minus Learned, without rule": {
+      "points": 0.013338845252859444,
+      "ci": [
+        -0.00319045434062076,
+        0.032238319025294254
+      ]
+    },
+    "AUROC Learned, with rule minus Learned, without rule": {
+      "points": 0.011457902714620438,
+      "ci": [
+        -0.005494831743741335,
+        0.031195154223608655
+      ]
+    },
+    "AUROC Rule, then low confidence minus Low confidence": {
+      "points": 0.0030694501860272227,
+      "ci": [
+        -0.01644886891910509,
+        0.022822816957014897
+      ]
+    }
+  },
+  "fp_definitions": {
+    "no overlap (paper)": {
+      "fp_violating": 65.48672566371681,
+      "fp_following": 33.43283582089553,
+      "auroc_rule": 0.5627015295576685,
+      "auroc_confidence": 0.7058839740939783
+    },
+    "under 10% on annotation": {
+      "fp_violating": 65.48672566371681,
+      "fp_following": 33.53233830845771,
+      "auroc_rule": 0.5624430013387157,
+      "auroc_confidence": 0.7072961727872474
+    },
+    "under 25% on annotation": {
+      "fp_violating": 65.48672566371681,
+      "fp_following": 34.12935323383085,
+      "auroc_rule": 0.5609116130775835,
+      "auroc_confidence": 0.7073177406719418
+    },
+    "IoU with annotation under 0.1": {
+      "fp_violating": 72.56637168141593,
+      "fp_following": 41.89054726368159,
+      "auroc_rule": 0.5563076823611178,
+      "auroc_confidence": 0.7991045596340656
+    }
+  },
+  "rule_loss_models": {
+    "regions": 1121,
+    "fp_violating": 60.67415730337079,
+    "fp_following": 32.07364341085272,
+    "auroc_rule": 0.5463526962168267,
+    "auroc_confidence": 0.7092179559570864
+  },
+  "areas": {
+    "fpn_mit_b3_512": {
+      "ExposedRebars": 0.92154643065418,
+      "Spalling": 0.8890125167519886,
+      "Cavity": 0.45325655219455885,
+      "Rockpocket": 0.6858467935391013,
+      "Rust": 0.7870152601748416,
+      "host (spalling | cavity | rock pocket)": 0.7759536865993338
+    },
+    "fpn_resnext50_32x4d_512": {
+      "ExposedRebars": 0.9169077485430269,
+      "Spalling": 0.7531329823320589,
+      "Cavity": 1.0176593121179527,
+      "Rockpocket": 1.0058164081241003,
+      "Rust": 0.6712172642831179,
+      "host (spalling | cavity | rock pocket)": 0.8203842739367403
+    },
+    "fpn_mit_b3_512_frac10": {
+      "ExposedRebars": 0.5946889567348557,
+      "Spalling": 0.6718326789370398,
+      "Cavity": 0.06258677230632001,
+      "Rockpocket": 0.27587557972173354,
+      "Rust": 0.612454202952828,
+      "host (spalling | cavity | rock pocket)": 0.518203243047202
+    },
+    "fpn_mit_b3_512_frac10_baseline_seed43": {
+      "ExposedRebars": 0.5742970509873875,
+      "Spalling": 0.659038636953483,
+      "Cavity": 0.15671117873914525,
+      "Rockpocket": 0.25918279225971536,
+      "Rust": 0.5918673398431379,
+      "host (spalling | cavity | rock pocket)": 0.5265344527000232
+    },
+    "fpn_mit_b3_512_frac10_baseline_seed44": {
+      "ExposedRebars": 0.5776550451861762,
+      "Spalling": 0.7453479177448902,
+      "Cavity": 0.11683028569929428,
+      "Rockpocket": 0.3055845194306733,
+      "Rust": 0.5826278044528712,
+      "host (spalling | cavity | rock pocket)": 0.5838922024173426
+    },
+    "fpn_mit_b3_512_frac10_rulesv2_lam1_seed42": {
+      "ExposedRebars": 0.589448046379198,
+      "Spalling": 0.7237399393209962,
+      "Cavity": 0.11044678227562504,
+      "Rockpocket": 0.2936702382856229,
+      "Rust": 0.5529680537280955,
+      "host (spalling | cavity | rock pocket)": 0.5661763055353457
+    },
+    "fpn_mit_b3_512_frac10_rulesv2_lam1_seed43": {
+      "ExposedRebars": 0.5218345854344619,
+      "Spalling": 0.6835922334517672,
+      "Cavity": 0.1388498570191778,
+      "Rockpocket": 0.20943387174156405,
+      "Rust": 0.5796174847272111,
+      "host (spalling | cavity | rock pocket)": 0.5377105139570925
+    },
+    "fpn_mit_b3_512_frac10_rulesv2_lam1_seed44": {
+      "ExposedRebars": 0.5955275023917609,
+      "Spalling": 0.6904200632287969,
+      "Cavity": 0.10563318204475693,
+      "Rockpocket": 0.3674940028786183,
+      "Rust": 0.5870889192021231,
+      "host (spalling | cavity | rock pocket)": 0.5439441214542788
+    },
+    "fpn_mit_b3_512_frac10_rulesv2_lam5_seed42": {
+      "ExposedRebars": 0.48507579309267074,
+      "Spalling": 0.6663617033224715,
+      "Cavity": 0.08877351313062413,
+      "Rockpocket": 0.3766847913001759,
+      "Rust": 0.5658907181453133,
+      "host (spalling | cavity | rock pocket)": 0.5263137219690678
+    },
+    "fpn_mit_b3_512_frac10_rulesv2_lam5_seed43": {
+      "ExposedRebars": 0.584302425302734,
+      "Spalling": 0.7057198839844159,
+      "Cavity": 0.0868714746700947,
+      "Rockpocket": 0.2804333919718535,
+      "Rust": 0.6104787694643002,
+      "host (spalling | cavity | rock pocket)": 0.5472844618329498
+    },
+    "fpn_mit_b3_512_frac10_rulesv2_lam5_seed44": {
+      "ExposedRebars": 0.5155797971481825,
+      "Spalling": 0.7106956230070256,
+      "Cavity": 0.07643833460135897,
+      "Rockpocket": 0.2684039660962738,
+      "Rust": 0.6026036849411882,
+      "host (spalling | cavity | rock pocket)": 0.5478026178708706
+    }
+  },
+  "annotations": {
+    "polygons": 1868,
+    "flagged": 372,
+    "not_flagged": 1496,
+    "decided_flagged": 371,
+    "decided_controls": 89,
+    "within_flagged": {
+      "auroc_err": 0.44937198642776355,
+      "auroc_wrong": 0.6558541859746678,
+      "auroc_missing": 0.3915743440233236,
+      "error_rate_low_half": 56.21621621621622,
+      "error_rate_high_half": 59.13978494623656
+    },
+    "within_controls": {
+      "auroc_err": 0.6007751937984497,
+      "auroc_wrong": 0.8295454545454546,
+      "auroc_missing": 0.4827586206896552,
+      "error_rate_low_half": 4.545454545454546,
+      "error_rate_high_half": 2.2222222222222223
+    },
+    "errors_found": {
+      "Random": {
+        "err@0.05": {
+          "pct": 4.978586723768737,
+          "ci": [
+            4.978586723768736,
+            4.978586723768738
+          ]
+        },
+        "err@0.1": {
+          "pct": 10.010706638115632,
+          "ci": [
+            10.01070663811563,
+            10.010706638115634
+          ]
+        },
+        "err@0.2": {
+          "pct": 20.021413276231264,
+          "ci": [
+            20.02141327623126,
+            20.021413276231268
+          ]
+        },
+        "err@0.3": {
+          "pct": 29.978586723768732,
+          "ci": [
+            29.97858672376873,
+            29.978586723768743
+          ]
+        },
+        "wrong@0.05": {
+          "pct": 4.978586723768737,
+          "ci": [
+            4.978586723768736,
+            4.978586723768738
+          ]
+        },
+        "wrong@0.1": {
+          "pct": 10.010706638115634,
+          "ci": [
+            10.01070663811563,
+            10.010706638115634
+          ]
+        },
+        "wrong@0.2": {
+          "pct": 20.021413276231268,
+          "ci": [
+            20.02141327623126,
+            20.021413276231268
+          ]
+        },
+        "wrong@0.3": {
+          "pct": 29.97858672376874,
+          "ci": [
+            29.97858672376873,
+            29.978586723768743
+          ]
+        },
+        "missing@0.05": {
+          "pct": 4.978586723768737,
+          "ci": [
+            4.978586723768736,
+            4.978586723768738
+          ]
+        },
+        "missing@0.1": {
+          "pct": 10.010706638115634,
+          "ci": [
+            10.01070663811563,
+            10.010706638115634
+          ]
+        },
+        "missing@0.2": {
+          "pct": 20.021413276231268,
+          "ci": [
+            20.02141327623126,
+            20.021413276231268
+          ]
+        },
+        "missing@0.3": {
+          "pct": 29.978586723768743,
+          "ci": [
+            29.97858672376873,
+            29.978586723768743
+          ]
+        }
+      },
+      "Rule (flagged first)": {
+        "err@0.05": {
+          "pct": 20.242806988672204,
+          "ci": [
+            16.212219214390775,
+            25.0
+          ]
+        },
+        "err@0.1": {
+          "pct": 40.70327856862047,
+          "ci": [
+            32.598763366570694,
+            50.26881720430107
+          ]
+        },
+        "err@0.2": {
+          "pct": 80.99666748950877,
+          "ci": [
+            64.89587033770006,
+            100.0
+          ]
+        },
+        "err@0.3": {
+          "pct": 83.36254422776268,
+          "ci": [
+            69.26626399043619,
+            100.0
+          ]
+        },
+        "wrong@0.05": {
+          "pct": 17.484460207515,
+          "ci": [
+            9.634468824825875,
+            25.0
+          ]
+        },
+        "wrong@0.1": {
+          "pct": 35.156925363497905,
+          "ci": [
+            19.372534088628374,
+            50.26881720430109
+          ]
+        },
+        "wrong@0.2": {
+          "pct": 69.97803088242622,
+          "ci": [
+            38.62004391521352,
+            100.0
+          ]
+        },
+        "wrong@0.3": {
+          "pct": 73.71570575248559,
+          "ci": [
+            46.261725194845575,
+            100.0
+          ]
+        },
+        "missing@0.05": {
+          "pct": 20.9804354967575,
+          "ci": [
+            16.63527437246529,
+            25.0
+          ]
+        },
+        "missing@0.1": {
+          "pct": 42.18646707412531,
+          "ci": [
+            33.449422662914074,
+            50.26881720430108
+          ]
+        },
+        "missing@0.2": {
+          "pct": 83.94323698437356,
+          "ci": [
+            66.58582864294958,
+            100.0
+          ]
+        },
+        "missing@0.3": {
+          "pct": 85.94227173732303,
+          "ci": [
+            70.74582588017272,
+            100.0
+          ]
+        }
+      },
+      "Low model probability": {
+        "err@0.05": {
+          "pct": 6.432293809484626,
+          "ci": [
+            3.358789531515623,
+            10.44807394636309
+          ]
+        },
+        "err@0.1": {
+          "pct": 14.37806851531858,
+          "ci": [
+            9.241627009977105,
+            20.51329823995576
+          ]
+        },
+        "err@0.2": {
+          "pct": 36.23417171800287,
+          "ci": [
+            25.208503921628598,
+            48.44592578239404
+          ]
+        },
+        "err@0.3": {
+          "pct": 55.063313127988515,
+          "ci": [
+            42.35518683741285,
+            66.58862240927142
+          ]
+        },
+        "wrong@0.05": {
+          "pct": 14.346223760012302,
+          "ci": [
+            5.353702594534426,
+            32.07715633423179
+          ]
+        },
+        "wrong@0.1": {
+          "pct": 25.105891580021538,
+          "ci": [
+            12.056122971673494,
+            47.826086956521735
+          ]
+        },
+        "wrong@0.2": {
+          "pct": 41.245393310035375,
+          "ci": [
+            19.675377570974135,
+            73.52941176470588
+          ]
+        },
+        "wrong@0.3": {
+          "pct": 82.06722029998461,
+          "ci": [
+            61.11111111111111,
+            93.29393596290434
+          ]
+        },
+        "missing@0.05": {
+          "pct": 4.315975302190115,
+          "ci": [
+            1.3682277554428977,
+            8.383233532934131
+          ]
+        },
+        "missing@0.1": {
+          "pct": 11.509267472506973,
+          "ci": [
+            6.862579054611097,
+            17.415730337078653
+          ]
+        },
+        "missing@0.2": {
+          "pct": 34.8940864423346,
+          "ci": [
+            23.03837375785488,
+            48.11455209566217
+          ]
+        },
+        "missing@0.3": {
+          "pct": 47.842012348904944,
+          "ci": [
+            34.75090839243816,
+            60.60408023691247
+          ]
+        }
+      },
+      "Rule, then low model probability": {
+        "err@0.05": {
+          "pct": 16.269919635755233,
+          "ci": [
+            10.783825105045082,
+            22.749099593556437
+          ]
+        },
+        "err@0.1": {
+          "pct": 40.10724375325708,
+          "ci": [
+            30.315360232977078,
+            51.62792498242696
+          ]
+        },
+        "err@0.2": {
+          "pct": 80.97122795468881,
+          "ci": [
+            64.8488768575631,
+            100.0
+          ]
+        },
+        "err@0.3": {
+          "pct": 87.31415196979256,
+          "ci": [
+            71.8149082060627,
+            100.0
+          ]
+        },
+        "wrong@0.05": {
+          "pct": 26.899169550023075,
+          "ci": [
+            13.17272467857679,
+            51.06501182033095
+          ]
+        },
+        "wrong@0.1": {
+          "pct": 48.41850519004154,
+          "ci": [
+            24.338025928829243,
+            81.13502358490564
+          ]
+        },
+        "wrong@0.2": {
+          "pct": 69.93784083006,
+          "ci": [
+            38.5378752993035,
+            100.0
+          ]
+        },
+        "wrong@0.3": {
+          "pct": 69.93784083006,
+          "ci": [
+            38.5378752993035,
+            100.0
+          ]
+        },
+        "missing@0.05": {
+          "pct": 13.427478717924803,
+          "ci": [
+            8.280596127486582,
+            19.886363636363633
+          ]
+        },
+        "missing@0.1": {
+          "pct": 37.884672097002124,
+          "ci": [
+            28.04726691140032,
+            49.35897435897436
+          ]
+        },
+        "missing@0.2": {
+          "pct": 83.92174198703,
+          "ci": [
+            66.54109748986116,
+            100.0
+          ]
+        },
+        "missing@0.3": {
+          "pct": 91.960870993515,
+          "ci": [
+            76.68661027730899,
+            100.00000000000001
+          ]
+        }
+      }
+    },
+    "differences": {
+      "err: Rule (flagged first) minus Low model probability @ 0.1": {
+        "points": 26.325210053301888,
+        "ci": [
+          19.431940874028356,
+          34.21874122233647
+        ]
+      },
+      "err: Rule (flagged first) minus Low model probability @ 0.2": {
+        "points": 44.7624957715059,
+        "ci": [
+          24.78436406951666,
+          64.2577452667814
+        ]
+      },
+      "err: Rule, then low model probability minus Rule (flagged first) @ 0.1": {
+        "points": -0.5960348153633888,
+        "ci": [
+          -7.453050859823408,
+          6.028705153956315
+        ]
+      },
+      "err: Rule, then low model probability minus Rule (flagged first) @ 0.2": {
+        "points": -0.025439534819952314,
+        "ci": [
+          -0.04699348013695186,
+          0.0
+        ]
+      },
+      "wrong: Rule (flagged first) minus Low model probability @ 0.1": {
+        "points": 10.051033783476367,
+        "ci": [
+          -1.2464157775753677,
+          25.268817204301072
+        ]
+      },
+      "wrong: Rule (flagged first) minus Low model probability @ 0.2": {
+        "points": 28.73263757239085,
+        "ci": [
+          13.075603065341454,
+          56.25
+        ]
+      },
+      "wrong: Rule, then low model probability minus Rule (flagged first) @ 0.1": {
+        "points": 13.261579826543638,
+        "ci": [
+          0.6475042972035436,
+          30.866206380604552
+        ]
+      },
+      "wrong: Rule, then low model probability minus Rule (flagged first) @ 0.2": {
+        "points": -0.040190052366227746,
+        "ci": [
+          -0.0821686159100267,
+          0.0
+        ]
+      },
+      "missing: Rule (flagged first) minus Low model probability @ 0.1": {
+        "points": 30.677199601618337,
+        "ci": [
+          22.893888627204237,
+          39.37156798285944
+        ]
+      },
+      "missing: Rule (flagged first) minus Low model probability @ 0.2": {
+        "points": 49.04915054203896,
+        "ci": [
+          24.116494867987367,
+          71.875
+        ]
+      },
+      "missing: Rule, then low model probability minus Rule (flagged first) @ 0.1": {
+        "points": -4.301794977123187,
+        "ci": [
+          -11.887687968302243,
+          2.7537418968048004
+        ]
+      },
+      "missing: Rule, then low model probability minus Rule (flagged first) @ 0.2": {
+        "points": -0.021494997343552313,
+        "ci": [
+          -0.044731153088419975,
+          0.0
+        ]
+      }
+    },
+    "unsure_sensitivity": {
+      "unsure as errors": {
+        "0.1": {
+          "Rule (flagged first)": 38.395105901287835,
+          "Low model probability": 13.49964474619089
+        },
+        "0.2": {
+          "Rule (flagged first)": 76.41114707507698,
+          "Low model probability": 33.970158680034736
+        }
+      },
+      "unsure as correct": {
+        "0.1": {
+          "Rule (flagged first)": 40.76879818741952,
+          "Low model probability": 14.40121273370389
+        },
+        "0.2": {
+          "Rule (flagged first)": 81.12683173319859,
+          "Low model probability": 36.23884116557184
+        }
+      }
+    }
+  }
+}

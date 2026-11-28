@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper (the full reference will be added on publication)."
+title: "Engineering-informed damage relations in concrete bridge inspection: code, results and audit verdicts"
+authors:
+  - family-names: Ullah
+    given-names: Mati
+  - family-names: Plevris
+    given-names: Vagelis
+  - family-names: Ahmad
+    given-names: Afaq
+  - family-names: Noman
+    given-names: Muhammad
+license: MIT
+type: software

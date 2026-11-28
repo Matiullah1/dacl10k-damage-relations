@@ -1,0 +1,230 @@
+{
+  "method": "recovery within held-out folds; image bootstrap, 10000 draws, seed 0",
+  "recall": {
+    "Random": {
+      "0.1": {
+        "within_fold": 9.977607829628187,
+        "pooled": 10.017075556487786
+      },
+      "0.2": {
+        "within_fold": 19.813612565186396,
+        "pooled": 20.03415111297557
+      },
+      "0.3": {
+        "within_fold": 30.18461397883718,
+        "pooled": 30.05284267106571
+      },
+      "rule": {
+        "within_fold": 10.232785048280245,
+        "pooled": 10.03235070793042
+      }
+    },
+    "Low confidence": {
+      "0.1": {
+        "within_fold": 15.365853658536585,
+        "pooled": 16.097560975609756
+      },
+      "0.2": {
+        "within_fold": 30.48780487804878,
+        "pooled": 30.975609756097562
+      },
+      "0.3": {
+        "within_fold": 47.31707317073171,
+        "pooled": 48.292682926829265
+      },
+      "rule": {
+        "within_fold": 15.853658536585366,
+        "pooled": 14.634146341463415
+      }
+    },
+    "Small area": {
+      "0.1": {
+        "within_fold": 14.75609756097561,
+        "pooled": 14.471544715447154
+      },
+      "0.2": {
+        "within_fold": 30.0,
+        "pooled": 30.24390243902439
+      },
+      "0.3": {
+        "within_fold": 44.390243902439025,
+        "pooled": 43.90243902439025
+      },
+      "rule": {
+        "within_fold": 16.747967479674795,
+        "pooled": 14.75609756097561
+      }
+    },
+    "Rule (violating first)": {
+      "0.1": {
+        "within_fold": 15.995410539815369,
+        "pooled": 16.62718126031835
+      },
+      "0.2": {
+        "within_fold": 26.772277083201928,
+        "pooled": 27.257957386895818
+      },
+      "0.3": {
+        "within_fold": 36.506989704917096,
+        "pooled": 36.37093050407838
+      },
+      "rule": {
+        "within_fold": 18.048780487804876,
+        "pooled": 18.048780487804876
+      }
+    },
+    "Rule, then low confidence": {
+      "0.1": {
+        "within_fold": 17.5609756097561,
+        "pooled": 18.536585365853657
+      },
+      "0.2": {
+        "within_fold": 32.4390243902439,
+        "pooled": 32.68292682926829
+      },
+      "0.3": {
+        "within_fold": 47.31707317073171,
+        "pooled": 47.31707317073171
+      },
+      "rule": {
+        "within_fold": 18.048780487804876,
+        "pooled": 18.048780487804876
+      }
+    },
+    "Learned, without rule": {
+      "0.1": {
+        "within_fold": 12.926829268292684,
+        "pooled": 13.658536585365853
+      },
+      "0.2": {
+        "within_fold": 28.78048780487805,
+        "pooled": 27.804878048780488
+      },
+      "0.3": {
+        "within_fold": 46.09756097560975,
+        "pooled": 44.8780487804878
+      },
+      "rule": {
+        "within_fold": 13.658536585365853,
+        "pooled": 13.902439024390244
+      }
+    },
+    "Learned, with rule flag": {
+      "0.1": {
+        "within_fold": 17.073170731707318,
+        "pooled": 17.804878048780488
+      },
+      "0.2": {
+        "within_fold": 31.70731707317073,
+        "pooled": 31.951219512195124
+      },
+      "0.3": {
+        "within_fold": 47.31707317073171,
+        "pooled": 46.09756097560975
+      },
+      "rule": {
+        "within_fold": 17.317073170731707,
+        "pooled": 17.073170731707318
+      }
+    },
+    "Learned, with rule": {
+      "0.1": {
+        "within_fold": 17.073170731707318,
+        "pooled": 17.073170731707318
+      },
+      "0.2": {
+        "within_fold": 31.21951219512195,
+        "pooled": 31.951219512195124
+      },
+      "0.3": {
+        "within_fold": 46.829268292682926,
+        "pooled": 46.09756097560975
+      },
+      "rule": {
+        "within_fold": 17.317073170731707,
+        "pooled": 16.829268292682926
+      }
+    }
+  },
+  "within_fold_auroc": {
+    "Low confidence": 0.7118068989467138,
+    "Small area": 0.6807190875100033,
+    "Rule (violating first)": 0.5668474520502007,
+    "Rule, then low confidence": 0.7169237141755986,
+    "Learned, without rule": 0.6927370399902866,
+    "Learned, with rule flag": 0.7071909745933407,
+    "Learned, with rule": 0.7049962743634696
+  },
+  "differences": {
+    "Learned, with rule flag minus Learned, without rule @ 0.1": {
+      "points": 4.146341463414634,
+      "ci": [
+        0.7193921702853165,
+        6.905388506591683
+      ]
+    },
+    "Learned, with rule flag minus Learned, without rule @ 0.2": {
+      "points": 2.926829268292682,
+      "ci": [
+        -0.2770468907939104,
+        6.217616580310882
+      ]
+    },
+    "Learned, with rule minus Learned, without rule @ 0.1": {
+      "points": 4.146341463414634,
+      "ci": [
+        0.7462223621347349,
+        6.907144897058438
+      ]
+    },
+    "Learned, with rule minus Learned, without rule @ 0.2": {
+      "points": 2.439024390243901,
+      "ci": [
+        -0.4367051111769342,
+        6.100328697370421
+      ]
+    },
+    "Rule, then low confidence minus Low confidence @ 0.1": {
+      "points": 2.195121951219514,
+      "ci": [
+        -0.9280922040326703,
+        4.857197661673364
+      ]
+    },
+    "Rule, then low confidence minus Low confidence @ 0.2": {
+      "points": 1.9512195121951201,
+      "ci": [
+        -2.315083979328167,
+        4.485530410662337
+      ]
+    },
+    "Rule (violating first) minus Low confidence @ 0.1": {
+      "points": 0.6295568812787842,
+      "ci": [
+        -3.4099123492476764,
+        3.098273469641724
+      ]
+    },
+    "Rule (violating first) minus Low confidence @ 0.2": {
+      "points": -3.715527794846853,
+      "ci": [
+        -10.010655082007048,
+        0.0017776392230451571
+      ]
+    },
+    "Learned, with rule flag minus Low confidence @ 0.1": {
+      "points": 1.7073170731707332,
+      "ci": [
+        -1.5748031496062982,
+        4.812909969550526
+      ]
+    },
+    "Learned, with rule flag minus Low confidence @ 0.2": {
+      "points": 1.2195121951219505,
+      "ci": [
+        -2.5862068965517224,
+        4.473782403770622
+      ]
+    }
+  }
+}

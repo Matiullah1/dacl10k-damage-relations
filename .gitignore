@@ -1,0 +1,19 @@
+# datasets (download separately, see README)
+Voxel51_dacl10k/
+external/
+cache/
+# model checkpoints and images
+*.pt
+*.pth
+*.png
+*.jpg
+*.zip
+# manuscript (added after publication)
+paper/*.tex
+paper/*.bib
+paper/*.bst
+paper/figures/
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

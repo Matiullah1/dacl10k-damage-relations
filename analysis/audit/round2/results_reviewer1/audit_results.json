@@ -1,0 +1,251 @@
+{
+  "reviewed": {
+    "flagged": 397,
+    "control": 100
+  },
+  "available": {
+    "flagged": 397,
+    "control": 100
+  },
+  "verdicts": {
+    "ok": {
+      "flagged": {
+        "k": 167,
+        "n": 397,
+        "pct": 42.0654911838791,
+        "ci": [
+          37.308193368892454,
+          46.97486951952463
+        ]
+      },
+      "control": {
+        "k": 94,
+        "n": 100,
+        "pct": 94.0,
+        "ci": [
+          87.52318455410406,
+          97.22138760368118
+        ]
+      }
+    },
+    "missing": {
+      "flagged": {
+        "k": 187,
+        "n": 397,
+        "pct": 47.103274559193956,
+        "ci": [
+          42.244413512256195,
+          52.01765706605479
+        ]
+      },
+      "control": {
+        "k": 4,
+        "n": 100,
+        "pct": 4.0,
+        "ci": [
+          1.566330399154762,
+          9.83707143588792
+        ]
+      }
+    },
+    "wrong": {
+      "flagged": {
+        "k": 42,
+        "n": 397,
+        "pct": 10.579345088161208,
+        "ci": [
+          7.922529237563502,
+          13.991735589016645
+        ]
+      },
+      "control": {
+        "k": 1,
+        "n": 100,
+        "pct": 1.0,
+        "ci": [
+          0.17674320641406505,
+          5.4486196178705315
+        ]
+      }
+    },
+    "other_missing": {
+      "flagged": {
+        "k": 0,
+        "n": 397,
+        "pct": 0.0,
+        "ci": [
+          0.0,
+          0.9583486778029368
+        ]
+      },
+      "control": {
+        "k": 0,
+        "n": 100,
+        "pct": 0.0,
+        "ci": [
+          3.469446951953614e-16,
+          3.699349820698568
+        ]
+      }
+    },
+    "unsure": {
+      "flagged": {
+        "k": 1,
+        "n": 397,
+        "pct": 0.2518891687657431,
+        "ci": [
+          0.04447847034564885,
+          1.4128205919519834
+        ]
+      },
+      "control": {
+        "k": 1,
+        "n": 100,
+        "pct": 1.0,
+        "ci": [
+          0.17674320641406505,
+          5.4486196178705315
+        ]
+      }
+    }
+  },
+  "notes": {
+    "beside": {
+      "flagged": {
+        "ok": 0,
+        "missing": 0,
+        "wrong": 0,
+        "other_missing": 0,
+        "unsure": 0
+      },
+      "control": {
+        "ok": 0,
+        "missing": 0,
+        "wrong": 0,
+        "other_missing": 0,
+        "unsure": 0
+      }
+    },
+    "hollow": {
+      "flagged": {
+        "ok": 0,
+        "missing": 0,
+        "wrong": 0,
+        "other_missing": 0,
+        "unsure": 0
+      },
+      "control": {
+        "ok": 0,
+        "missing": 0,
+        "wrong": 0,
+        "other_missing": 0,
+        "unsure": 0
+      }
+    },
+    "nail / tie / wire": {
+      "flagged": {
+        "ok": 0,
+        "missing": 0,
+        "wrong": 6,
+        "other_missing": 0,
+        "unsure": 0
+      },
+      "control": {
+        "ok": 0,
+        "missing": 0,
+        "wrong": 0,
+        "other_missing": 0,
+        "unsure": 0
+      }
+    },
+    "weathering / erosion": {
+      "flagged": {
+        "ok": 0,
+        "missing": 24,
+        "wrong": 0,
+        "other_missing": 0,
+        "unsure": 0
+      },
+      "control": {
+        "ok": 0,
+        "missing": 0,
+        "wrong": 0,
+        "other_missing": 0,
+        "unsure": 0
+      }
+    },
+    "spalling": {
+      "flagged": {
+        "ok": 1,
+        "missing": 170,
+        "wrong": 1,
+        "other_missing": 0,
+        "unsure": 0
+      },
+      "control": {
+        "ok": 0,
+        "missing": 2,
+        "wrong": 0,
+        "other_missing": 0,
+        "unsure": 0
+      }
+    },
+    "uncertain (?)": {
+      "flagged": {
+        "ok": 0,
+        "missing": 0,
+        "wrong": 0,
+        "other_missing": 0,
+        "unsure": 0
+      },
+      "control": {
+        "ok": 0,
+        "missing": 0,
+        "wrong": 0,
+        "other_missing": 0,
+        "unsure": 0
+      }
+    }
+  },
+  "error_rate": {
+    "flagged": {
+      "k": 229,
+      "n_decided": 396,
+      "pct": 57.82828282828283,
+      "ci": [
+        52.91204725211613,
+        62.594098654530185
+      ],
+      "unsure": 1,
+      "if_unsure_all_errors": 57.9345088161209,
+      "if_unsure_all_correct": 57.68261964735516
+    },
+    "control": {
+      "k": 5,
+      "n_decided": 99,
+      "pct": 5.05050505050505,
+      "ci": [
+        2.1763234491416874,
+        11.282702686248857
+      ],
+      "unsure": 1,
+      "if_unsure_all_errors": 6.0,
+      "if_unsure_all_correct": 5.0
+    }
+  },
+  "flagged_vs_control": {
+    "fisher_p": 2.2476733224000408e-24,
+    "odds_ratio": 25.779640718562874,
+    "rate_ratio": 11.450000000000001
+  },
+  "dataset_error_estimate": {
+    "pct": 15.52689393939394,
+    "ci": [
+      11.937168253780715,
+      19.116619625007164
+    ],
+    "share_of_errors_in_flagged": 73.9292364990689,
+    "pct_missing": 12.611994949494951,
+    "pct_wrong": 2.9148989898989903
+  }
+}

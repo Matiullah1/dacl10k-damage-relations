@@ -1,0 +1,49 @@
+{
+  "encoder": "mit_b3",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "areas": {
+    "ExposedRebars": {
+      "pred_px": 154647,
+      "label_px": 262359,
+      "both_px": 102891
+    },
+    "Spalling": {
+      "pred_px": 4768556,
+      "label_px": 6588770,
+      "both_px": 3051417
+    },
+    "Cavity": {
+      "pred_px": 210495,
+      "label_px": 1905850,
+      "both_px": 56007
+    },
+    "Rockpocket": {
+      "pred_px": 183632,
+      "label_px": 625300,
+      "both_px": 48105
+    },
+    "Rust": {
+      "pred_px": 3112457,
+      "label_px": 5628638,
+      "both_px": 2279960
+    },
+    "host (spalling | cavity | rock pocket)": {
+      "pred_px": 5145408,
+      "label_px": 9087996,
+      "both_px": 3423702
+    }
+  },
+  "check_vs_paper": {
+    "stored": {
+      "regions": 198,
+      "violating": 15,
+      "false_positive": 68
+    },
+    "now": {
+      "regions": 198,
+      "violating": 15,
+      "false_positive": 68
+    },
+    "identical": true
+  }
+}

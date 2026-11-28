@@ -1,0 +1,9 @@
+# Analysis, figures and checks (tested versions). Training runs on Google Colab; the notebooks install
+# segmentation-models-pytorch themselves and use Colab's PyTorch.
+numpy>=2.4
+pandas>=3.0
+scipy>=1.18
+scikit-learn>=1.9
+matplotlib>=3.11
+opencv-python>=5.0
+openpyxl>=3.1

@@ -1,0 +1,255 @@
+{
+  "checks": {
+    "1": {
+      "cards": 497,
+      "with_verdict": 497,
+      "missing_note": []
+    },
+    "2": {
+      "cards": 497,
+      "with_verdict": 497,
+      "missing_note": [
+        "A142",
+        "A273"
+      ]
+    },
+    "pair": {
+      "identical_verdicts": 464,
+      "both_noted": 325,
+      "identical_notes": 282,
+      "identical_notes_ignoring_case": 284,
+      "identical_free_text_notes": 23,
+      "examples_free_text": [
+        [
+          "A001",
+          "rock pocket; labelled as erosion"
+        ],
+        [
+          "A003",
+          "Spalling; labelled as erosion"
+        ],
+        [
+          "A012",
+          "Spalling; labelled as erosion"
+        ],
+        [
+          "A027",
+          "Spalling; labelled as erosion"
+        ],
+        [
+          "A115",
+          "Spalling; labelled as erosion"
+        ],
+        [
+          "A164",
+          "Spalling; labelled as erosion"
+        ],
+        [
+          "A172",
+          "rock pocket; labelled as erosion"
+        ],
+        [
+          "A196",
+          "rock pocket; labelled as erosion"
+        ],
+        [
+          "A220",
+          "tendon cladding tube"
+        ],
+        [
+          "A234",
+          "spalling; labelled as erosion"
+        ],
+        [
+          "A241",
+          "Spalling; labelled as erosion"
+        ],
+        [
+          "A244",
+          "Spalling; labelled as erosion"
+        ],
+        [
+          "A251",
+          "Spalling; labelled as erosion"
+        ],
+        [
+          "A252",
+          "Spalling; labelled as erosion"
+        ],
+        [
+          "A255",
+          "Spalling; labelled as erosion"
+        ]
+      ]
+    }
+  },
+  "reviewers": {
+    "1": {
+      "flagged": {
+        "k": 229,
+        "n": 396,
+        "unsure": 1,
+        "pct": 57.82828282828283,
+        "ci": [
+          52.91204725211613,
+          62.594098654530185
+        ],
+        "wrong": 42,
+        "missing": 187
+      },
+      "control": {
+        "k": 5,
+        "n": 99,
+        "unsure": 1,
+        "pct": 5.05050505050505,
+        "ci": [
+          2.1763234491416874,
+          11.282702686248857
+        ],
+        "wrong": 1,
+        "missing": 4
+      },
+      "fisher_p": 2.2476733224000408e-24,
+      "ratio": 11.450000000000001,
+      "dataset_estimate": 15.52689393939394,
+      "dataset_estimate_wrong": 2.9148989898989894,
+      "share_errors_in_flagged": 73.9292364990689,
+      "types": {
+        "flagged": {
+          "rock pocket as erosion": 3,
+          "missing rock pocket": 12,
+          "note: labelled as erosion": 24,
+          "wrong: nail / tie / fixer": 6,
+          "missing spalling": 170,
+          "spalling as erosion": 21,
+          "wrong: rust stain": 24,
+          "note: thin cover": 105,
+          "wrong: steel element": 7,
+          "wrong: concrete or paint": 2,
+          "missing rust": 5,
+          "wrong: other": 3
+        },
+        "control": {
+          "missing spalling": 2,
+          "rust label on unrusted bar": 1,
+          "missing rust": 1,
+          "wrong: concrete or paint": 1
+        }
+      },
+      "by_rule": {
+        "host rule only": [
+          215,
+          355
+        ],
+        "rust rule only": [
+          3,
+          25
+        ],
+        "both rules": [
+          11,
+          16
+        ]
+      }
+    },
+    "2": {
+      "flagged": {
+        "k": 243,
+        "n": 394,
+        "unsure": 3,
+        "pct": 61.6751269035533,
+        "ci": [
+          56.78369946569142,
+          66.34109006044595
+        ],
+        "wrong": 41,
+        "missing": 202
+      },
+      "control": {
+        "k": 6,
+        "n": 100,
+        "unsure": 0,
+        "pct": 6.0,
+        "ci": [
+          2.7786123963188194,
+          12.47681544589592
+        ],
+        "wrong": 1,
+        "missing": 5
+      },
+      "fisher_p": 2.7985235006198133e-26,
+      "ratio": 10.279187817258883,
+      "dataset_estimate": 17.05151269035533,
+      "dataset_estimate_wrong": 2.867109137055838,
+      "share_errors_in_flagged": 71.79722358169393,
+      "types": {
+        "flagged": {
+          "rock pocket as erosion": 3,
+          "missing rock pocket": 12,
+          "note: labelled as erosion": 25,
+          "wrong: nail / tie / fixer": 6,
+          "missing spalling": 182,
+          "spalling as erosion": 22,
+          "note: thin cover": 82,
+          "wrong: rust stain": 22,
+          "wrong: steel element": 7,
+          "missing rust": 9,
+          "wrong: concrete or paint": 3,
+          "wrong: other": 3
+        },
+        "control": {
+          "missing spalling": 3,
+          "rust label on unrusted bar": 1,
+          "missing rust": 1,
+          "wrong: concrete or paint": 1
+        }
+      },
+      "by_rule": {
+        "host rule only": [
+          227,
+          354
+        ],
+        "rust rule only": [
+          6,
+          25
+        ],
+        "both rules": [
+          10,
+          15
+        ]
+      }
+    }
+  },
+  "agreement": {
+    "percent": 93.36016096579476,
+    "kappa4": 0.8842677204247963,
+    "n_both_decided": 493,
+    "percent_binary": 94.32048681541582,
+    "kappa_binary": 0.8864727942627805,
+    "confusion": {
+      "ok": {
+        "ok": 238,
+        "missing": 21,
+        "wrong": 1,
+        "unsure": 1
+      },
+      "missing": {
+        "ok": 5,
+        "missing": 185,
+        "wrong": 1,
+        "unsure": 0
+      },
+      "wrong": {
+        "ok": 1,
+        "missing": 1,
+        "wrong": 40,
+        "unsure": 1
+      },
+      "unsure": {
+        "ok": 1,
+        "missing": 0,
+        "wrong": 0,
+        "unsure": 1
+      }
+    }
+  }
+}

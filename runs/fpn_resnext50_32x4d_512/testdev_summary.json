@@ -1,0 +1,9 @@
+{
+  "encoder": "resnext50_32x4d",
+  "images": 1012,
+  "images_with_er": 123,
+  "er_blobs": 289,
+  "outside_host_pct": 6.228373702422146,
+  "no_rust_near_pct": 0.6920415224913494,
+  "images_flagged": 14
+}

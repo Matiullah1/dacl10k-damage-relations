@@ -1,0 +1,101 @@
+stem_i,stem_j,dhash,phash,phash_dihedral_min,ncc32,orb_inliers,verdict,note,source,g_i,g_j,category,exp_i,exp_j
+dacl10k_v2_train_2900,dacl10k_v2_train_2888,5.0,14.0,14.0,0.9248782992362976,653.0,same_scene,same arch/repair patch; slight shift,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3038,dacl10k_v2_train_3042,26.0,10.0,10.0,0.8884117603302002,171.0,same_scene,same view; slight shift,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_4211,dacl10k_v2_train_4210,4.0,4.0,4.0,0.9913177490234376,1049.0,same_scene,consecutive shot (09:10); near-identical view,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3776,dacl10k_v2_train_2594,0.0,0.0,2.0,0.9996084570884703,478.0,same_photo,same photo at two resolutions,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3035,dacl10k_v2_train_3034,15.0,18.0,16.0,0.9485268592834472,105.0,same_scene,same underpass soffit; slight shift,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3166,dacl10k_v2_train_3167,21.0,24.0,24.0,0.9548546671867372,459.0,same_scene,consecutive shot (10:03); missed by pHash (p=24),hash/NCC candidate,train_other,train_subset,b:subset-vs-outside,0,0
+dacl10k_v2_train_4135,dacl10k_v2_validation_0611,5.0,4.0,4.0,0.9079054594039916,1191.0,same_scene,consecutive shot (09:01),hash/NCC candidate,train_other,validation,a:train-val,0,0
+dacl10k_v2_train_3783,dacl10k_v2_train_3784,0.0,0.0,0.0,1.0,2000.0,same_photo,byte-identical files (715631 bytes),hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_4093,dacl10k_v2_train_4665,23.0,18.0,18.0,0.9262160658836364,292.0,same_scene,same spall at wall base; consecutive shot,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_4314,dacl10k_v2_train_4313,13.0,10.0,10.0,0.8954894542694092,412.0,same_scene,consecutive shot (10:17/10:18),hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3177,dacl10k_v2_train_3178,3.0,2.0,2.0,0.9961105585098268,1469.0,same_scene,consecutive shot (10:51); near-identical view,hash/NCC candidate,train_other,train_subset,b:subset-vs-outside,0,0
+dacl10k_v2_train_3177,dacl10k_v2_testdev_0490,5.0,26.0,26.0,0.9611087441444396,230.0,same_scene,consecutive shot (10:51 vs 10:50); missed by pHash (p=26),hash/NCC candidate,train_other,testdev,c:trainval-testdev,0,0
+dacl10k_v2_train_3177,dacl10k_v2_testdev_0491,8.0,30.0,26.0,0.9641751050949096,219.0,same_scene,consecutive shot; missed by pHash (p=30),hash/NCC candidate,train_other,testdev,c:trainval-testdev,0,0
+dacl10k_v2_train_5762,dacl10k_v2_train_5761,8.0,20.0,20.0,0.705253541469574,582.0,same_scene,same spall; different zoom,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3161,dacl10k_v2_train_3162,2.0,4.0,4.0,0.9945147633552552,1672.0,same_scene,consecutive shot (10:00); near-identical view,hash/NCC candidate,train_other,train_other,within:train_other,3,3
+dacl10k_v2_train_5261,dacl10k_v2_train_5141,5.0,20.0,20.0,0.7373268604278564,35.0,possible_same_scene,same bearing block with chalk marks; different viewpoint,hash/NCC candidate,train_other,train_subset,b:subset-vs-outside,0,0
+dacl10k_v2_train_3767,dacl10k_v2_testdev_0574,6.0,4.0,4.0,0.7599009871482849,1263.0,same_scene,same scene; slightly different framing,hash/NCC candidate,train_other,testdev,c:trainval-testdev,0,0
+dacl10k_v2_train_4201,dacl10k_v2_train_4202,8.0,4.0,4.0,0.933215320110321,1036.0,same_scene,consecutive shot,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3090,dacl10k_v2_train_3089,8.0,30.0,26.0,0.8496214151382446,16.0,same_scene,same rust line on wall; different framing,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_4112,dacl10k_v2_train_4111,15.0,6.0,6.0,0.7576209902763367,455.0,same_scene,same bearing; different framing (11:32),hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_4684,dacl10k_v2_train_1588,7.0,10.0,10.0,0.9020525813102722,1041.0,same_scene,same wall view at two resolutions/crops,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_4329,dacl10k_v2_train_4328,19.0,4.0,6.0,0.8755975961685181,691.0,same_scene,same object; slightly different framing,hash/NCC candidate,train_other,train_subset,b:subset-vs-outside,0,0
+dacl10k_v2_train_3785,dacl10k_v2_testdev_0575,0.0,0.0,0.0,0.9999998211860656,2000.0,same_photo,byte-identical files (743511 bytes),hash/NCC candidate,train_other,testdev,c:trainval-testdev,0,0
+dacl10k_v2_train_4685,dacl10k_v2_validation_0331,1.0,0.0,0.0,0.999975085258484,1801.0,same_photo,same photo at two resolutions; train copy has 2 ExposedRebars polygons; validation copy has 0,hash/NCC candidate,train_other,validation,a:train-val,2,0
+dacl10k_v2_train_2004,dacl10k_v2_train_4374,0.0,0.0,0.0,0.9999783039093018,1784.0,same_photo,same photo at two resolutions,hash/NCC candidate,train_other,train_other,within:train_other,4,4
+dacl10k_v2_train_4200,dacl10k_v2_train_4199,12.0,10.0,10.0,0.8335844874382019,113.0,same_scene,consecutive shot,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_4099,dacl10k_v2_validation_0606,7.0,6.0,6.0,0.8584628701210022,1145.0,same_scene,same defect; different framing (10:09),hash/NCC candidate,train_other,validation,a:train-val,0,0
+dacl10k_v2_train_2932,dacl10k_v2_train_2933,8.0,8.0,10.0,0.7942847609519958,227.0,same_scene,same pier; different framing,hash/NCC candidate,train_other,train_subset,b:subset-vs-outside,0,0
+dacl10k_v2_train_3176,dacl10k_v2_train_3175,20.0,24.0,24.0,0.9676862359046936,219.0,same_scene,consecutive shot (10:46); missed by pHash (p=24),hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3860,dacl10k_v2_train_1772,33.0,32.0,0.0,-0.1669694036245346,569.0,same_photo,same photo rotated by 90 degrees and downscaled (found only by dihedral pHash),hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_4151,dacl10k_v2_testdev_0629,8.0,12.0,12.0,0.8208714127540588,801.0,same_scene,crack gauge held on same crack (11:47 both),hash/NCC candidate,train_other,testdev,c:trainval-testdev,0,0
+dacl10k_v2_train_5078,dacl10k_v2_validation_0725,8.0,20.0,20.0,0.6980239748954773,122.0,possible_same_scene,same pipe fitting from two angles (27.10.2017),hash/NCC candidate,train_other,validation,a:train-val,0,0
+dacl10k_v2_train_3179,dacl10k_v2_validation_0498,2.0,2.0,2.0,0.9983035922050476,1601.0,same_scene,consecutive shot (timestamp 10:51 in both); near-identical view,hash/NCC candidate,train_other,validation,a:train-val,4,5
+dacl10k_v2_train_3178,dacl10k_v2_testdev_0490,4.0,26.0,26.0,0.950061023235321,224.0,same_scene,consecutive shot (10:51 vs 10:50); missed by pHash (p=26),hash/NCC candidate,train_subset,testdev,c:trainval-testdev,0,0
+dacl10k_v2_train_3178,dacl10k_v2_testdev_0491,7.0,28.0,26.0,0.9653905034065248,349.0,same_scene,consecutive shot; missed by pHash (p=28),hash/NCC candidate,train_subset,testdev,c:trainval-testdev,0,0
+dacl10k_v2_train_3601,dacl10k_v2_validation_0533,17.0,10.0,10.0,0.8554254174232483,484.0,same_scene,same spall; ruler moved,hash/NCC candidate,train_other,validation,a:train-val,0,0
+dacl10k_v2_train_6194,dacl10k_v2_train_3720,2.0,2.0,2.0,0.9992259740829468,559.0,same_photo,same photo at two resolutions,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_4122,dacl10k_v2_train_4121,9.0,8.0,8.0,0.9199833869934082,708.0,same_scene,consecutive shot,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_2826,dacl10k_v2_train_2827,9.0,8.0,8.0,0.8969038128852844,1277.0,same_scene,same pier; different framing,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3165,dacl10k_v2_train_3164,0.0,6.0,6.0,0.9933640956878662,1116.0,same_scene,consecutive shot (10:03),hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3165,dacl10k_v2_testdev_0486,13.0,24.0,24.0,0.9454591870307922,60.0,possible_same_scene,same culvert wall with calcite deposits; different distance (10:03),hash/NCC candidate,train_other,testdev,c:trainval-testdev,0,0
+dacl10k_v2_train_4231,dacl10k_v2_train_4232,4.0,8.0,8.0,0.9326290488243104,1141.0,same_scene,same bearing; different framing (11:00),hash/NCC candidate,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_3036,dacl10k_v2_testdev_0469,21.0,12.0,12.0,0.9070574045181274,163.0,same_scene,same underpass view,hash/NCC candidate,train_other,testdev,c:trainval-testdev,0,0
+dacl10k_v2_train_4209,dacl10k_v2_train_4208,4.0,14.0,14.0,0.8264173269271851,1010.0,same_scene,consecutive shot,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3261,dacl10k_v2_validation_0507,10.0,10.0,10.0,0.8368809223175049,431.0,same_scene,same patch; measuring tape moved,hash/NCC candidate,train_other,validation,a:train-val,0,0
+dacl10k_v2_train_4480,dacl10k_v2_train_4479,10.0,24.0,24.0,0.9189295768737792,206.0,same_scene,consecutive shot of same bearing,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_4438,dacl10k_v2_validation_0651,5.0,2.0,2.0,0.99607115983963,966.0,same_scene,consecutive shot; near-identical view,hash/NCC candidate,train_other,validation,a:train-val,0,0
+dacl10k_v2_train_4156,dacl10k_v2_testdev_0630,7.0,20.0,20.0,0.9354165196418762,656.0,same_scene,consecutive shot (12:59),hash/NCC candidate,train_other,testdev,c:trainval-testdev,0,0
+dacl10k_v2_train_5593,dacl10k_v2_testdev_0794,3.0,4.0,4.0,0.9800392985343932,1129.0,same_photo,same photo; 762x519 vs 762x513 (slight crop),hash/NCC candidate,train_other,testdev,c:trainval-testdev,0,0
+dacl10k_v2_train_6037,dacl10k_v2_testdev_0478,0.0,2.0,2.0,0.9988555312156676,1664.0,same_photo,same photo at two resolutions,hash/NCC candidate,train_other,testdev,c:trainval-testdev,0,0
+dacl10k_v2_validation_0454,dacl10k_v2_testdev_0435,9.0,6.0,6.0,0.8678137063980103,1201.0,same_scene,same view; slightly different framing,hash/NCC candidate,validation,testdev,c:trainval-testdev,0,0
+dacl10k_v2_validation_0641,dacl10k_v2_testdev_0651,4.0,12.0,14.0,0.8704517483711243,1333.0,same_scene,near-identical; validation copy has 1 ExposedRebars polygon,hash/NCC candidate,validation,testdev,c:trainval-testdev,1,0
+dacl10k_v2_validation_0494,dacl10k_v2_testdev_0484,12.0,22.0,24.0,0.90696781873703,426.0,same_scene,consecutive shot (10:00 both),hash/NCC candidate,validation,testdev,c:trainval-testdev,0,0
+dacl10k_v2_train_3018,dacl10k_v2_train_3019,7.0,8.0,8.0,0.9280145764350892,740.0,same_scene,consecutive shot,hash/NCC candidate,train_other,train_other,within:train_other,0,0
+dacl10k_v2_testdev_0490,dacl10k_v2_testdev_0491,3.0,6.0,6.0,0.9867108464241028,1034.0,same_scene,consecutive shot (10:50),hash/NCC candidate,testdev,testdev,within:testdev,0,0
+dacl10k_v2_train_2621,dacl10k_v2_train_2622,,,,,107.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_2804,dacl10k_v2_train_2806,,,,,324.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_2884,dacl10k_v2_train_2885,,,,,61.0,same_scene,,adjacent-ID ORB,train_other,train_subset,b:subset-vs-outside,0,0
+dacl10k_v2_train_2898,dacl10k_v2_train_2900,,,,,136.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_2924,dacl10k_v2_train_2925,,,,,209.0,same_scene,,adjacent-ID ORB,train_other,train_subset,b:subset-vs-outside,0,0
+dacl10k_v2_train_2927,dacl10k_v2_train_2928,,,,,263.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_2937,dacl10k_v2_train_2938,,,,,791.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_2941,dacl10k_v2_train_2942,,,,,119.0,same_scene,,adjacent-ID ORB,train_other,train_subset,b:subset-vs-outside,0,0
+dacl10k_v2_train_2942,dacl10k_v2_train_2943,,,,,434.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_3030,dacl10k_v2_train_3032,,,,,184.0,same_scene,,adjacent-ID ORB,train_other,train_subset,b:subset-vs-outside,0,0
+dacl10k_v2_train_3032,dacl10k_v2_train_3033,,,,,161.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_3130,dacl10k_v2_train_3131,,,,,44.0,same_scene,,adjacent-ID ORB,train_other,train_subset,b:subset-vs-outside,0,0
+dacl10k_v2_train_3153,dacl10k_v2_train_3154,,,,,326.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_3234,dacl10k_v2_train_3235,,,,,178.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_3259,dacl10k_v2_train_3260,,,,,223.0,same_scene,"subset image has 1 ExposedRebars polygon, twin outside has 0",adjacent-ID ORB,train_other,train_subset,b:subset-vs-outside,0,1
+dacl10k_v2_train_3267,dacl10k_v2_train_3268,,,,,255.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_3342,dacl10k_v2_train_3343,,,,,198.0,same_scene,exposed rebar visible; 1 polygon in each image,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,1,1
+dacl10k_v2_train_4124,dacl10k_v2_train_4125,,,,,708.0,same_scene,,adjacent-ID ORB,train_other,train_subset,b:subset-vs-outside,0,0
+dacl10k_v2_train_4125,dacl10k_v2_train_4126,,,,,646.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_4266,dacl10k_v2_train_4267,,,,,909.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_4270,dacl10k_v2_train_4271,,,,,156.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_4306,dacl10k_v2_train_4307,,,,,324.0,same_scene,exposed rebars; 1 polygon in each image,adjacent-ID ORB,train_other,train_subset,b:subset-vs-outside,1,1
+dacl10k_v2_train_4320,dacl10k_v2_train_4321,,,,,405.0,same_scene,"outside image has 1 ExposedRebars polygon, subset twin has 0",adjacent-ID ORB,train_other,train_subset,b:subset-vs-outside,1,0
+dacl10k_v2_train_4428,dacl10k_v2_train_4430,,,,,107.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_4594,dacl10k_v2_train_4595,,,,,115.0,possible_same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_3275,dacl10k_v2_train_3276,,,,,455.0,same_scene,,adjacent-ID ORB,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_4117,dacl10k_v2_train_4118,,,,,138.0,same_scene,,adjacent-ID ORB,train_other,train_other,within:train_other,5,4
+dacl10k_v2_train_4544,dacl10k_v2_train_4545,,,,,138.0,same_scene,,adjacent-ID ORB,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_2854,dacl10k_v2_train_2855,,,,,422.0,same_scene,,adjacent-ID ORB,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3338,dacl10k_v2_train_3339,,,,,259.0,same_scene,,adjacent-ID ORB,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_4429,dacl10k_v2_train_4431,,,,,46.0,same_scene,,adjacent-ID ORB,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3554,dacl10k_v2_train_3555,,,,,863.0,same_scene,,adjacent-ID ORB,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_2910,dacl10k_v2_train_2911,,,,,188.0,same_scene,,adjacent-ID ORB,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_2720,dacl10k_v2_train_2721,,,,,298.0,same_scene,,adjacent-ID ORB,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3345,dacl10k_v2_train_3346,,,,,163.0,same_scene,,adjacent-ID ORB,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_2647,dacl10k_v2_train_2648,,,,,76.0,same_scene,,adjacent-ID ORB,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_2924,dacl10k_v2_train_2926,,,,,83.0,same_scene,,adjacent-ID ORB,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_4180,dacl10k_v2_train_4181,,,,,173.0,same_scene,,adjacent-ID ORB,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3011,dacl10k_v2_train_3012,,,,,203.0,same_scene,,adjacent-ID ORB,train_other,train_other,within:train_other,0,0
+dacl10k_v2_train_3394,dacl10k_v2_train_3396,,,,,22.0,possible_same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_4494,dacl10k_v2_train_4495,,,,,28.0,possible_same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_3356,dacl10k_v2_train_3357,,,,,21.0,same_scene,exposed rebar at slab edge; 1 polygon in each image (08:57 / 08:58),adjacent-ID ORB,train_other,train_subset,b:subset-vs-outside,1,1
+dacl10k_v2_train_4428,dacl10k_v2_train_4429,,,,,26.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_3226,dacl10k_v2_train_3227,,,,,133.0,same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0
+dacl10k_v2_train_3751,dacl10k_v2_train_3752,,,,,45.0,possible_same_scene,,adjacent-ID ORB,train_subset,train_other,b:subset-vs-outside,0,0

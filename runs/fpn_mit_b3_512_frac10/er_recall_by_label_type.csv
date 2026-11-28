@@ -1,0 +1,4 @@
+labelled ER blobs,n,found %,pixels covered %
+all,240,52.5,38.7
+inside Spalling|Cavity|Rockpocket,194,58.2,43.6
+outside (the label breaks the rule),46,28.3,15.0

@@ -1,0 +1,4 @@
+rule applied after prediction,ER IoU %,ER precision %,ER recall %,ER blobs,false-positive blobs
+none,45.1,64.81,59.72,282,107
+drop_rule_breaking_regions,42.84,64.49,56.06,261,94
+keep_only_pixels_inside_host,42.62,64.42,55.73,269,95

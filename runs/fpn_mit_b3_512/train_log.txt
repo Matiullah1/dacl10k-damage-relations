@@ -1,0 +1,30 @@
+epoch 1/30  loss 0.7082  476s
+epoch 2/30  loss 0.5469  474s
+epoch 3/30  loss 0.4935  475s
+epoch 4/30  loss 0.4714  475s
+epoch 5/30  loss 0.4478  475s
+epoch 6/30  loss 0.4347  475s
+epoch 7/30  loss 0.4206  475s
+epoch 8/30  loss 0.4095  475s
+epoch 9/30  loss 0.3915  475s
+epoch 10/30  loss 0.3837  475s  val mIoU 36.98
+epoch 11/30  loss 0.3706  475s
+epoch 12/30  loss 0.3593  475s
+epoch 13/30  loss 0.3530  475s
+epoch 14/30  loss 0.3413  475s
+epoch 15/30  loss 0.3250  475s
+epoch 16/30  loss 0.3174  475s
+epoch 17/30  loss 0.3072  475s
+epoch 18/30  loss 0.2936  475s
+epoch 19/30  loss 0.2825  475s
+epoch 20/30  loss 0.2724  475s  val mIoU 41.09
+epoch 21/30  loss 0.2631  475s
+epoch 22/30  loss 0.2551  475s
+epoch 23/30  loss 0.2507  475s
+epoch 24/30  loss 0.2449  475s
+epoch 25/30  loss 0.2386  475s
+epoch 26/30  loss 0.2334  475s
+epoch 27/30  loss 0.2337  475s
+epoch 28/30  loss 0.2304  475s
+epoch 29/30  loss 0.2271  475s
+epoch 30/30  loss 0.2284  475s  val mIoU 42.26

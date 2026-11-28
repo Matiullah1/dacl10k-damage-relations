@@ -1,0 +1,39 @@
+{
+  "val_mIoU": 0.2647950382320556,
+  "per_class_iou": {
+    "Crack": 0.199980132821428,
+    "ACrack": 0.22850836321473816,
+    "Wetspot": 0.08727245393233042,
+    "Efflorescence": 0.20246163523145808,
+    "Rust": 0.3812172893344917,
+    "Rockpocket": 0.052393195664288836,
+    "Hollowareas": 0.4523122828271096,
+    "Cavity": 0.045413998735083234,
+    "Spalling": 0.3557118564939291,
+    "Graffiti": 0.5435167830213595,
+    "Weathering": 0.29365704954113675,
+    "Restformwork": 0.1714211209640316,
+    "ExposedRebars": 0.0,
+    "Bearing": 0.35046961907787916,
+    "EJoint": 0.3659609654540746,
+    "Drainage": 0.40341995634261824,
+    "PEquipment": 0.6258030202365992,
+    "JTape": 0.24188863027254645,
+    "WConccor": 0.029697373243952815
+  },
+  "rule_checks": [
+    {
+      "rule": "ER inside Spalling|Cavity|Rockpocket",
+      "labels_violated_pct": 19.166666666666664,
+      "model_violated_pct": NaN,
+      "room_to_improve": false
+    },
+    {
+      "rule": "Rust within 5% of ER",
+      "labels_violated_pct": 2.083333333333337,
+      "model_violated_pct": NaN,
+      "room_to_improve": false
+    }
+  ],
+  "verdict": "CANNOT JUDGE: 240 ExposedRebars blobs in the labels, 0 in the predictions"
+}
