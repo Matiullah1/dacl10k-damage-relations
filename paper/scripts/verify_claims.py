@@ -251,8 +251,8 @@ chk("3.2", "no baseline meets the room-to-improve criterion", "No baseline met t
 host_area = {run: 100 * A["areas"][run]["host (spalling | cavity | rock pocket)"] for run in A["areas"]}
 chk("3.2", "MiT-B3 host area", "rates. Predicted host areas were 78\\% and 82\\% of annotated", host_area[FULL[0]], 78, 0)
 chk("3.2", "ResNeXt-50 host area", "rates. Predicted host areas were 78\\% and 82\\% of annotated", host_area[FULL[1]], 82, 0)
-chk("3.2", "10% host area min", "52--58\\% for the reduced-data runs", min(host_area[BASE10[s]] for s in SEEDS), 52, 0)
-chk("3.2", "10% host area max", "52--58\\% for the reduced-data runs", max(host_area[BASE10[s]] for s in SEEDS), 58, 0)
+chk("3.2", "10% host area min", "52 to 58\\% for the reduced-data runs", min(host_area[BASE10[s]] for s in SEEDS), 52, 0)
+chk("3.2", "10% host area max", "52 to 58\\% for the reduced-data runs", max(host_area[BASE10[s]] for s in SEEDS), 58, 0)
 for run, a_, b_ in ((FULL[0], "82.5", "41.3"), (FULL[1], "71.6", "28.3")):
     chk("3.2", f"found following, {run}", f"{a_}", val(run, "ER found % (rule-following labels)"), a_)
     chk("3.2", f"found violating, {run}", f"{b_}", val(run, "ER found % (rule-breaking labels)"), b_)
@@ -292,8 +292,8 @@ chk("3.3", "lambda 1 IoU and recall change < 1 point on average", "At $\\lambda=
     abs(mean(diffs(1, "IoU ExposedRebars"))) < 1 and abs(mean(diffs(1, "ER px covered % (rule-following labels)"))) < 1, None)
 rl_runs = [RULE(l, s) for l in (1, 5) for s in SEEDS]
 early = {run: min(x for x in ratios(run)[1:3]) for run in rl_runs}
-chk("3.3", "rule-loss runs: lowest ratio in epoch 2-3, min", "predicted-to-annotated pixel ratio fell to 0.00--0.21 before recovering,", min(early.values()), "0.00", 2)
-chk("3.3", "rule-loss runs: lowest ratio in epoch 2-3, max", "predicted-to-annotated pixel ratio fell to 0.00--0.21 before recovering,", max(early.values()), "0.21", 2)
+chk("3.3", "rule-loss runs: lowest ratio in epoch 2-3, min", "predicted-to-annotated pixel ratio fell to between 0.00 and 0.21 before recovering,", min(early.values()), "0.00", 2)
+chk("3.3", "rule-loss runs: lowest ratio in epoch 2-3, max", "predicted-to-annotated pixel ratio fell to between 0.00 and 0.21 before recovering,", max(early.values()), "0.21", 2)
 # Fig. 5, seed-42 baseline: the original run did not log the ratio, so the figure uses a repeat run (epochs 1-20,
 # notebooks/dacl10k_seed42_ratio_repeat.ipynb) with the same settings and the same 694 training images
 REP42 = ROOT / "repeat_runs" / "fpn_mit_b3_512_frac10_baseline_seed42_ratio_repeat"
@@ -312,8 +312,8 @@ chk("3.3", "seed-42 repeat: original has no ratio; repeat = seed 42, no rule los
 chk("3.3", "spalling IoU baseline", "incomplete. Spalling IoU was 35.7\\% for the baseline", low("IoU Spalling"), "35.7")
 chk("3.3", "spalling IoU lambda 5", "and 36.0\\% at $\\lambda=5$", lam(5, "IoU Spalling"), "36.0")
 rl_area = [host_area[run] for run in rl_runs]
-chk("3.3", "rule-loss host area min", "host areas were 52--58\\% and 53--57\\% of annotated", min(rl_area), 53, 0)
-chk("3.3", "rule-loss host area max", "host areas were 52--58\\% and 53--57\\% of annotated", max(rl_area), 57, 0)
+chk("3.3", "rule-loss host area min", "host areas were 52 to 58\\% and 53 to 57\\% of annotated", min(rl_area), 53, 0)
+chk("3.3", "rule-loss host area max", "host areas were 52 to 58\\% and 53 to 57\\% of annotated", max(rl_area), 57, 0)
 chk("3.3", "found following, lambda 5", "to 53.1\\% at $\\lambda=5$, with decreases in two of the three seeds", lam(5, "ER found % (rule-following labels)"), "53.1")
 chk("3.3", "found following lower in two seeds", "to 53.1\\% at $\\lambda=5$, with decreases in two of the three seeds", sum(x < 0 for x in diffs(5, "ER found % (rule-following labels)")) == 2, None)
 
@@ -452,8 +452,8 @@ frag_w = "flagged annotations was 52.9 to 62.6\\% for Reviewer 1 and 56.8 to 66.
 chk("3.5", "Wilson intervals quoted in the text", frag_w,
     [f"{x:.1f}" for n in ("1", "2") for g in ("flagged", "control") for x in R2["reviewers"][n][g]["ci"]] ==
     ["52.9", "62.6", "2.2", "11.3", "56.8", "66.3", "2.8", "12.5"], None)
-chk("3.5", "not reinforcement r1", "of all polygons, 2.9\\% for both", R2["reviewers"]["1"]["dataset_estimate_wrong"], "2.9")
-chk("3.5", "not reinforcement r2", "of all polygons, 2.9\\% for both", R2["reviewers"]["2"]["dataset_estimate_wrong"], "2.9")
+chk("3.5", "not reinforcement r1", "an estimated 2.9\\% of all polygons marked objects other than reinforcement", R2["reviewers"]["1"]["dataset_estimate_wrong"], "2.9")
+chk("3.5", "not reinforcement r2", "an estimated 2.9\\% of all polygons marked objects other than reinforcement", R2["reviewers"]["2"]["dataset_estimate_wrong"], "2.9")
 chk("3.5", "share of errors in flagged r1", "an estimated 74\\% and 72\\% of all errors", R2["reviewers"]["1"]["share_errors_in_flagged"], 74, 0)
 chk("3.5", "share of errors in flagged r2", "an estimated 74\\% and 72\\% of all errors", R2["reviewers"]["2"]["share_errors_in_flagged"], 72, 0)
 br = lambda n, k: 100 * R2["reviewers"][str(n)]["by_rule"][k][0] / R2["reviewers"][str(n)]["by_rule"][k][1]
@@ -466,7 +466,7 @@ ty = lambda n, k: R2["reviewers"][str(n)]["types"]["flagged"].get(k, 0)
 for k, t1, t2, frag in (("missing spalling", 170, 182, "recorded error, occurring in 170 and 182 flagged annotations,"), ("spalling as erosion", 21, 22, "flagged annotations, including 21 and 22 labelled as erosion"),
                         ("missing rock pocket", 12, 12, "Each reviewer identified 12 missing rock-pocket"), ("rock pocket as erosion", 3, 3, "including three labelled as erosion"),
                         ("missing rust", 5, 9, "Missing rust occurred in five and nine flagged annotations"), ("wrong: rust stain", 24, 22, "Label wrong: rust stain & 24 (6.0) & 0 (0.0) & 22 (5.5) & 0 (0.0)"),
-                        ("wrong: steel element", 7, 7, "(plate, angle, pipe, joint)} & 7 (1.8) & 0 (0.0) & 7 (1.8) & 0 (0.0)"), ("wrong: nail / tie / fixer", 6, 6, "Label wrong: nail, tie wire or fixer & 6 (1.5) & 0 (0.0) & 6 (1.5) & 0 (0.0)"),
+                        ("wrong: steel element", 7, 7, "(plate, angle, pipe, joint)} & 7 (1.8) & 0 (0.0) & 7 (1.8) & 0 (0.0)"), ("wrong: nail / tie / fixer", 6, 6, "Label wrong: nail, tie wire, or fixer & 6 (1.5) & 0 (0.0) & 6 (1.5) & 0 (0.0)"),
                         ("note: thin cover", 105, 82, "explanation, accounting for 105 and 82 polygons. A violation")):
     chk("3.5", f"{k} r1", frag, ty(1, k), t1, 0)
     chk("3.5", f"{k} r2", frag, ty(2, k), t2, 0)
@@ -579,7 +579,7 @@ chk("sensitivity", "no near rule crosses the 70% frequency criterion across radi
 cov = [float(x["inside_host"]) for x in allr]
 for t, tv in ((0.25, 358), (0.5, 372), (0.75, 393)):
     chk("sensitivity", f"polygons below {t:.0%} host coverage", "training and validation splits, 358, 372, and 393 polygons had less", sum(v < t for v in cov), tv, 0)
-chk("sensitivity", "containment holds for 80-82% at 25/50/75%", "Approximately 80--82\\% satisfied containment at each threshold.",
+chk("sensitivity", "containment holds for 80-82% at 25/50/75%", "Approximately 80 to 82\\% satisfied containment at each threshold.",
     all(80 <= 100 * sum(v >= t for v in cov) / len(cov) <= 82.5 for t in (0.25, 0.5, 0.75)), None)
 keyd = {x["review_id"]: x for x in key}
 for n, t in ((1, "62.2"), (2, "65.6")):
@@ -589,14 +589,14 @@ for n, t in ((1, "62.2"), (2, "65.6")):
     low_band, mid_band = band(0, 0.25), band(0.25, 0.5)
     chk("sensitivity", f"reviewer {n}: error rate, host coverage < 25%", "overlap gave error rates of 62.2\\% and 65.6\\%; among those",
         100 * sum(x in ("missing", "wrong") for x in low_band) / len(low_band), t)
-    chk("sensitivity", f"reviewer {n}: errors with 25-50% coverage", "those with between 25 and 50\\% overlap, four of", sum(x in ("missing", "wrong") for x in mid_band), 4, 0)
-    chk("sensitivity", f"reviewer {n}: decided with 25-50% coverage", "those with between 25 and 50\\% overlap, four of", len(mid_band), 14, 0)
+    chk("sensitivity", f"reviewer {n}: errors with 25-50% coverage", "those with between 25 and 50\\% overlap, 4 of", sum(x in ("missing", "wrong") for x in mid_band), 4, 0)
+    chk("sensitivity", f"reviewer {n}: decided with 25-50% coverage", "those with between 25 and 50\\% overlap, 4 of", len(mid_band), 14, 0)
 chk("sensitivity", "polygons added at 75%", "threshold to 75\\% would add 21 polygons to the", sum(0.5 <= v < 0.75 for v in cov), 21, 0)
 chk("sensitivity", "of these, audited (controls)", "as randomly sampled controls",
     sum(1 for x in key if 0.5 <= float(x["inside_host"]) < 0.75), 2, 0)
 chk("host-aware", "rule-violating share of eligible polygons", "polygons make up 19.9\\% of the eligible",
     100 * SR[1]["annotations"]["flagged"] / SR[1]["annotations"]["polygons"], "19.9")
-chk("host-aware", "20% budget covers the flagged group", "population, so a 20\\% budget covers almost",
+chk("host-aware", "20% budget covers the flagged group", "population, so a 20\\% budget of 374 polygons covers all of",
     0 <= round(0.2 * SR[1]["annotations"]["polygons"]) - SR[1]["annotations"]["flagged"] <= 5, None)
 
 # ---------------------------------------------------------------- host-aware comparator (analysis/screening/host_comparator.py)
@@ -639,7 +639,7 @@ for n, (v, d, lo, hi, wd, wlo, whi) in ((1, ("46.5", "5.8", "-0.6", "12.6", "13.
     chk("host-aware", f"r{n}: gain CI low", frag2, x["ci"][0], lo)
     chk("host-aware", f"r{n}: gain CI high", frag2, x["ci"][1], hi)
     x = hd(n, "wrong: Rule, then model combined minus Rule (flagged first) @ 0.1")
-    frag2 = "incorrect object identities: 13.3 and 15.1 points, with intervals of 2.7 to 30.2 and 3.6 to 32.5. Within flagged"
+    frag2 = "incorrect object identities: 13.3 and 15.1 points, with intervals of 2.7 to 30.2 and 3.6 to 32.5. Among flagged"
     chk("host-aware", f"r{n}: not-reinforcement gain", frag2, x["points"], wd)
     chk("host-aware", f"r{n}: not-reinforcement gain CI low", frag2, x["ci"][0], wlo)
     chk("host-aware", f"r{n}: not-reinforcement gain CI high", frag2, x["ci"][1], whi)
@@ -701,7 +701,7 @@ for line in tab_rl.splitlines():
 holm = [min(1.0, (len(pvals) - i) * p) for i, p in enumerate(sorted(pvals))]
 holm = [max(holm[:i + 1]) for i in range(len(holm))]
 chk("additional checks", "14 paired t-tests in Table 7", "none of the fourteen tests", len(pvals) == 14, None)
-chk("additional checks", "no Holm-adjusted p below 0.05", "tests remained below 0.05 after Holm correction.", min(holm) >= 0.05, None)
+chk("additional checks", "no Holm-adjusted p below 0.05", "tests was below 0.05 after Holm correction.", min(holm) >= 0.05, None)
 # Fig. 5: only the lambda=1, seed-42 run lies in the lower-right quadrant (recall up, FP down)
 quad = []
 for s in SEEDS:
